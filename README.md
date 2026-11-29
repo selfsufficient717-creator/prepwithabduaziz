@@ -25,3 +25,9 @@ The Vocabulary page has two word sets:
 - **Cambridge Vocabulary**: about 4,300 words from the Cambridge IELTS 8–16 reading passages (IELTS 15 covers Test 1 only), grouped by book, test and passage. They live in `cambridge-vocab.js`, which loads only when a student opens that set.
 
 Both sets have flashcards, a meaning quiz, fill in the blank, synonyms and antonyms, words in context, spelling, a matching game and a word list.
+
+## CDI Materials (IELTS track)
+
+Computer-delivered IELTS practice tests, at `#s-cdi`. Test content lives in `cdi-tests.js` (questions, answer key, audioscript) and the audio in `cdi/`. The test screen plays each part's recording once, moves to the next part automatically, then gives a 2-minute final check and submits. Answers are marked instantly, converted to a band with the instructor's chart (`CDI_BANDS` in `index.html`), and the analysis shows where each answer is spoken in the audioscript.
+
+- Listening Test 1, compiled by Olimjon Shokirov (free resource).
