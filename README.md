@@ -8,6 +8,15 @@ The site is `index.html` plus a few data files (`premium-mock-*.js`, `cambridge-
 
 Replace `index.html` in this repository with the new version. GitHub Pages republishes it within a minute or two.
 
+## SAT and IELTS tracks
+
+Every visit starts with the welcome screen, which ends with the question "What are you focused on right now?" and two buttons, IELTS and SAT. The choice is remembered in the browser and can be changed any time with the SAT | IELTS switch in the top bar.
+
+- **SAT track:** the SAT homepage, lessons, practice tests, mock tests, homework, SAT Intro vocabulary and the SAT dashboard.
+- **IELTS track:** the IELTS homepage, Cambridge Vocabulary and the IELTS dashboard.
+
+In the code, anything marked `data-only="sat"` or `data-only="ielts"` shows only on that track.
+
 ## Vocabulary
 
 The Vocabulary page has two word sets:

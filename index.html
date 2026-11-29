@@ -328,6 +328,32 @@
     .userchip { padding-right: 8px; }
   }
   .nav ul a.on { color: var(--pale); background: rgba(243,230,208,.12); }
+  /* ===== Tracks: SAT / IELTS ===== */
+  html[data-track="ielts"] [data-only="sat"], html[data-track="sat"] [data-only="ielts"], html:not([data-track]) [data-only="ielts"] { display: none !important; }
+  .trk { display: inline-flex; padding: 3px; gap: 2px; border-radius: 999px; border: 1px solid rgba(243,230,208,.35); background: rgba(0,0,0,.12); flex: none; }
+  .trk button { border: 0; background: none; color: var(--on-d-2); font: 700 12.5px/1 var(--display); letter-spacing: .12em; padding: 8px 12px; border-radius: 999px; cursor: pointer; }
+  .trk button[aria-pressed="true"] { background: #fbf5ea; color: var(--deep); }
+  .trk button:focus-visible { outline: 2px solid #fbf5ea; outline-offset: 2px; }
+  @media (max-width: 620px) { .trk button { padding: 7px 9px; letter-spacing: .06em; } }
+  .intro-q { font: 600 clamp(18px, 3vw, 22px)/1.3 var(--display); letter-spacing: .02em; color: #fbf5ea; margin-top: 4px; }
+  .intro-tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: min(400px, 100%); }
+  .intro-track { min-width: 0; min-height: 68px; padding: 10px 12px; border-radius: 16px; border: 2px solid rgba(243,230,208,.6); background: transparent; color: #fbf5ea; cursor: pointer;
+    font: 700 26px/1 var(--display); letter-spacing: .12em; display: grid; place-items: center; gap: 4px; transition: background .18s, color .18s, transform .18s, border-color .18s; }
+  .intro-track small { font: 500 11.5px/1 var(--body); letter-spacing: .02em; opacity: .8; }
+  .intro-track:hover, .intro-track:focus-visible { background: #fbf5ea; color: var(--deep); border-color: #fbf5ea; transform: translateY(-2px); outline: none; }
+  .intro-track.last { border-color: #fbf5ea; box-shadow: 0 0 0 4px rgba(243,230,208,.18); }
+  .intro-choose { display: grid; gap: 14px; justify-items: center; opacity: 0; transform: translateY(10px); transition: opacity .5s, transform .5s; pointer-events: none; }
+  .intro.ready .intro-choose { opacity: 1; transform: none; pointer-events: auto; }
+  .intro-choose:focus { outline: none; }
+  .intro.ready .intro-skip { opacity: 0; pointer-events: none; }
+  .ihow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .ihow li { list-style: none; background: var(--sheet); border: 1px solid var(--line); border-radius: 18px; padding: 22px; display: grid; gap: 8px; align-content: start; }
+  .ihow li b { font-family: var(--display); font-size: 34px; font-weight: 700; color: var(--deep); line-height: 1; }
+  .ihow li h3 { font-size: 19px; }
+  .ihow li p { color: var(--ink-2); font-size: 15px; }
+  .ibooks { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .ibooks span { font: 600 13px var(--display); letter-spacing: .08em; padding: 6px 10px; border-radius: 8px; background: rgba(243,230,208,.14); border: 1px solid var(--line-d); }
+  @media (max-width: 760px) { .ihow { grid-template-columns: 1fr; } }
 
   /* hero stamp */
   .hero-stamp { position: absolute; right: -40px; top: 50%; width: min(520px, 48vw); height: auto; transform: translateY(-50%) rotate(-8deg); opacity: .16; pointer-events: none; user-select: none; }
@@ -376,8 +402,7 @@
   .intro-msg span { opacity: 0; display: inline-block; transform: translateY(8px); transition: opacity .4s ease, transform .4s ease; }
   .intro-msg span.on { opacity: 1; transform: none; }
   .intro-sign { font: 500 13px var(--display); letter-spacing: .24em; text-transform: uppercase; opacity: 0; transition: opacity .6s; }
-  .intro-go { margin-top: 6px; opacity: 0; transform: translateY(10px); transition: opacity .5s, transform .5s; pointer-events: none; }
-  .intro.ready .intro-go, .intro.ready .intro-sign { opacity: 1; transform: none; pointer-events: auto; }
+  .intro.ready .intro-sign { opacity: 1; transform: none; pointer-events: auto; }
   .intro-skip { position: absolute; top: calc(26px + env(safe-area-inset-top, 0px)); right: 30px; background: none; border: 1px solid rgba(243,230,208,.4); color: var(--pale); border-radius: 999px; padding: 6px 14px; font: 600 13px var(--body); cursor: pointer; z-index: 2; }
   .intro.leave { animation: introOut .8s cubic-bezier(.7,0,.3,1) forwards; }
   @keyframes introOut { to { clip-path: circle(0% at 50% 50%); opacity: .6; } }
@@ -394,7 +419,19 @@
     .intro-msg span { opacity: 1; transform: none; }
   }
 </style>
-<script>document.documentElement.classList.add('js');</script>
+<script>document.documentElement.classList.add('js');
+/* Track: 'sat' or 'ielts'. Chosen in the welcome screen or the header switch; the whole site follows it. */
+(function () {
+  var t = 'sat'; try { t = localStorage.getItem('v800-track') === 'ielts' ? 'ielts' : 'sat'; } catch (e) {}
+  document.documentElement.dataset.track = t;
+  window.getTrack = function () { return document.documentElement.dataset.track === 'ielts' ? 'ielts' : 'sat'; };
+  window.setTrack = function (n) {
+    n = n === 'ielts' ? 'ielts' : 'sat';
+    document.documentElement.dataset.track = n;
+    try { localStorage.setItem('v800-track', n); } catch (e) {}
+    document.dispatchEvent(new CustomEvent('trackchange', { detail: n }));
+  };
+})();</script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
@@ -405,9 +442,15 @@
   <div class="intro-inner">
     <div class="intro-frame"><div class="intro-clip"><img src="aziz.webp" alt="Abduaziz Rustamov" /></div><img class="intro-badge" src="logo.png?v=2" alt="" /></div>
     <p class="intro-hello" id="introHello"><span id="introTyped"></span><span class="caret"></span></p>
-    <p class="intro-msg" id="introMsg">Thank you for choosing prepwithabduaziz, I hope my website will help you seize the scope you've been hunting!</p>
+    <p class="intro-msg" id="introMsg">Thank you for choosing prepwithabduaziz! I hope this website helps you reach your academic milestones!</p>
     <p class="intro-sign">Abduaziz Rustamov &middot; Instructor</p>
-    <button class="btn btn-white intro-go" id="introGo" type="button">Enter the website <svg><use href="#i-arrow"/></svg></button>
+    <div class="intro-choose" id="introChoose" role="group" aria-labelledby="introQ">
+      <p class="intro-q" id="introQ">What are you focused on right now?</p>
+      <div class="intro-tracks">
+        <button class="intro-track" type="button" data-pick="ielts">IELTS<small>Cambridge vocabulary</small></button>
+        <button class="intro-track" type="button" data-pick="sat">SAT<small>Reading &amp; Writing</small></button>
+      </div>
+    </div>
   </div>
 </div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -432,13 +475,14 @@
     <a href="#top" class="brand" aria-label="Prep with Abduaziz, home"><img src="logo.png?v=2" alt="" class="brand-logo" width="40" height="40" /><span class="brand-word"><span>Prep with</span><b>Abduaziz</b></span></a>
     <ul id="navlist">
       <li><a href="#top" data-nav="home">Home</a></li>
-      <li><a href="#s-lessons">Lessons</a></li>
-      <li><a href="#s-practice">Practice</a></li>
-      <li><a href="#s-mock">Mock tests</a></li>
+      <li data-only="sat"><a href="#s-lessons">Lessons</a></li>
+      <li data-only="sat"><a href="#s-practice">Practice</a></li>
+      <li data-only="sat"><a href="#s-mock">Mock tests</a></li>
       <li><a href="#s-vocab">Vocabulary</a></li>
-      <li><a href="#s-homework">Homework</a></li>
+      <li data-only="sat"><a href="#s-homework">Homework</a></li>
       <li><a href="#student">My dashboard</a></li>
     </ul>
+    <div class="trk" role="group" aria-label="Choose your exam"><button type="button" data-settrack="sat" aria-pressed="false">SAT</button><button type="button" data-settrack="ielts" aria-pressed="false">IELTS</button></div>
     <div class="authbox" id="authBox"><button class="btn btn-white btn-sm" type="button" disabled>Loading&hellip;</button></div>
     <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navlist"><svg><use href="#i-menu"/></svg></button>
   </div>
@@ -447,11 +491,11 @@
 <main id="top">
 
 <!-- ============ HERO ============ -->
-<section class="hero on-deep">
+<section class="hero on-deep" data-only="sat">
   <img src="logo.png?v=2" alt="" class="hero-stamp" aria-hidden="true" width="640" height="640" />
   <div class="wrap">
     <div class="hero-copy">
-      <span class="note h-in" style="--d:.1s">SAT &amp; IELTS preparation · Free for everyone</span>
+      <span class="note h-in" style="--d:.1s">SAT Reading &amp; Writing · Free for everyone</span>
       <h1 class="h-in" style="--d:.25s">The verbal section, <mark>taught like a craft.</mark></h1>
       <p class="lede h-in" style="--d:.45s">Strategy lessons, timed practice, two full-length mock tests and vocabulary tools, all free. Sign in once with Google and your progress follows you on any device.</p>
       <div class="hero-cta h-in" style="--d:.6s">
@@ -477,10 +521,10 @@
   </div>
 </section>
 
-<div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>Words in Context</span><span>Text Structure</span><span>Cross-Text Connections</span><span>Command of Evidence</span><span>Inferences</span><span>Transitions</span><span>Rhetorical Synthesis</span><span>Boundaries</span><span>Form, Structure &amp; Sense</span><span>Words in Context</span><span>Text Structure</span><span>Cross-Text Connections</span><span>Command of Evidence</span><span>Inferences</span><span>Transitions</span><span>Rhetorical Synthesis</span><span>Boundaries</span><span>Form, Structure &amp; Sense</span></div></div>
+<div class="ribbon" aria-hidden="true" data-only="sat"><div class="ribbon-track"><span>Words in Context</span><span>Text Structure</span><span>Cross-Text Connections</span><span>Command of Evidence</span><span>Inferences</span><span>Transitions</span><span>Rhetorical Synthesis</span><span>Boundaries</span><span>Form, Structure &amp; Sense</span><span>Words in Context</span><span>Text Structure</span><span>Cross-Text Connections</span><span>Command of Evidence</span><span>Inferences</span><span>Transitions</span><span>Rhetorical Synthesis</span><span>Boundaries</span><span>Form, Structure &amp; Sense</span></div></div>
 
 <!-- ============ METHOD ============ -->
-<section class="sec" id="method">
+<section class="sec" id="method" data-only="sat">
   <div class="wrap method">
     <div class="method-copy">
       <span class="note">The method</span>
@@ -497,7 +541,7 @@
 </section>
 
 <!-- ============ INSIDE ============ -->
-<section class="sec inside" id="inside">
+<section class="sec inside" id="inside" data-only="sat">
   <div class="wrap">
     <div class="head">
       <div>
@@ -515,14 +559,14 @@
       </article>
       <article class="bx w2"><div class="ic"><svg><use href="#i-timer"/></svg></div><h3>Timed practice</h3><p>Instant results and an explanation for every question.</p></article>
       <article class="bx w2"><div class="ic"><svg><use href="#i-pen"/></svg></div><h3>Checked homework</h3><p>Targeted homework after each lesson, with feedback from the instructor.</p></article>
-      <article class="bx w2"><div class="ic"><svg><use href="#i-cards"/></svg></div><h3>Vocabulary</h3><p>Two word sets, SAT Intro and Cambridge Vocabulary, with flashcards, quizzes, fill-in-the-blank, synonyms, spelling and a matching game.</p></article>
+      <article class="bx w2"><div class="ic"><svg><use href="#i-cards"/></svg></div><h3>Vocabulary</h3><p>SAT Intro: high-frequency SAT words with flashcards, quizzes, fill-in-the-blank, spelling and a matching game.</p></article>
       <article class="bx w2"><div class="ic"><svg><use href="#i-chart"/></svg></div><h3>Visible progress</h3><p>Lessons done, practice history, and your score target in one view.</p></article>
     </div>
   </div>
 </section>
 
 <!-- ============ DOMAINS ============ -->
-<section class="sec" id="domains">
+<section class="sec" id="domains" data-only="sat">
   <div class="wrap">
     <div class="head">
       <div>
@@ -547,6 +591,54 @@
   </div>
 </section>
 
+<!-- ============ IELTS HERO ============ -->
+<section class="hero on-deep" data-only="ielts">
+  <img src="logo.png?v=2" alt="" class="hero-stamp" aria-hidden="true" width="640" height="640" />
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="note h-in" style="--d:.1s">IELTS Academic · Free for everyone</span>
+      <h1 class="h-in" style="--d:.25s">Master IELTS <mark>reading vocabulary.</mark></h1>
+      <p class="lede h-in" style="--d:.45s">Every key word from the Cambridge IELTS 8–16 reading passages, sorted by book, test and passage. Flashcards and six kinds of exercises, all free. Sign in once with Google and your progress follows you on any device.</p>
+      <div class="hero-cta h-in" style="--d:.6s">
+        <a href="#s-vocab" class="btn btn-white">Start learning free <svg><use href="#i-arrow"/></svg></a>
+        <a href="#ielts-how" class="btn btn-ghost">How it works</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="scorebox">
+        <div class="scorebox-top"><span>Cambridge IELTS books</span><b>8–16</b></div>
+        <div class="ibooks"><span>IELTS 8</span><span>IELTS 9</span><span>IELTS 10</span><span>IELTS 11</span><span>IELTS 12</span><span>IELTS 13</span><span>IELTS 14</span><span>IELTS 15</span><span>IELTS 16</span></div>
+      </div>
+      <div class="facts">
+        <div><b>4289</b><span>words</span></div>
+        <div><b>99</b><span>reading passages</span></div>
+        <div><b>8</b><span>study modes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true" data-only="ielts"><div class="ribbon-track"><span>Flashcards</span><span>Meaning quiz</span><span>Fill in the blank</span><span>Synonyms &amp; antonyms</span><span>Words in context</span><span>Spelling</span><span>Matching game</span><span>Word list</span><span>Flashcards</span><span>Meaning quiz</span><span>Fill in the blank</span><span>Synonyms &amp; antonyms</span><span>Words in context</span><span>Spelling</span><span>Matching game</span><span>Word list</span></div></div>
+
+<!-- ============ IELTS: HOW IT WORKS ============ -->
+<section class="sec" id="ielts-how" data-only="ielts">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="note">How it works</span>
+        <h2 class="h2">Learn the words <mark>before you meet them in the test.</mark></h2>
+      </div>
+      <p class="lede" style="max-width:44ch">The vocabulary follows the real Cambridge practice tests, so each passage you study prepares you for the reading it comes from.</p>
+    </div>
+    <ol class="ihow" style="padding:0;margin:0">
+      <li><b>1</b><h3>Pick a book and passage</h3><p>Choose any Cambridge IELTS book from 8 to 16, then one reading passage or the whole book.</p></li>
+      <li><b>2</b><h3>Study with flashcards</h3><p>Each word has a clear definition, an example sentence, and synonyms and opposites where they help.</p></li>
+      <li><b>3</b><h3>Practise until it sticks</h3><p>Meaning quiz, fill in the blank, synonyms, words in context, spelling and a matching game. Words you get right are marked as mastered.</p></li>
+    </ol>
+    <div class="p-btnrow" style="margin-top:22px"><a href="#s-vocab" class="btn btn-deep">Open Cambridge Vocabulary <svg><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
 <!-- ============ INSTRUCTOR ============ -->
 <section class="sec" id="teacher" style="padding-top:0">
   <div class="wrap">
@@ -554,8 +646,8 @@
       <div class="teacher-art on-deep"><img src="aziz.webp" alt="Abduaziz Rustamov, instructor" loading="lazy" /><span>Your instructor</span></div>
       <div class="teacher-info">
         <span class="note">Instructor</span>
-        <blockquote>A higher verbal score comes from a system you repeat every week. Patterns, practice, feedback.</blockquote>
-        <div class="who">Abduaziz Rustamov<small>English instructor · SAT Reading &amp; Writing strategy and language</small></div>
+        <blockquote data-only="sat">A higher verbal score comes from a system you repeat every week. Patterns, practice, feedback.</blockquote><blockquote data-only="ielts">A wider vocabulary comes from a system you repeat every day. Read, review, practise.</blockquote>
+        <div class="who">Abduaziz Rustamov<small><span data-only="sat">English instructor · SAT Reading &amp; Writing strategy and language</span><span data-only="ielts">English instructor · IELTS and SAT preparation</span></small></div>
         <div class="contact">
           <span class="handle">@rustamovabduaziz</span>
           <a class="btn btn-outline btn-sm" href="https://t.me/rustamovabduaziz" target="_blank" rel="noopener"><svg><use href="#i-send"/></svg>Message on Telegram</a>
@@ -566,7 +658,7 @@
 </section>
 
 <!-- ============ APPLY ============ -->
-<section class="sec apply on-deep" id="apply">
+<section class="sec apply on-deep" id="apply" data-only="sat">
   <div class="wrap apply-grid">
     <div class="apply-copy">
       <span class="note">Apply</span>
@@ -647,7 +739,7 @@
 </section>
 
 <!-- ============ ALREADY ENROLLED ============ -->
-<section class="sec" id="enrolled">
+<section class="sec" id="enrolled" data-only="sat">
   <div class="wrap enrolled">
     <div class="enr-copy">
       <span class="note">Free for everyone</span>
@@ -683,7 +775,7 @@
 </section>
 
 <!-- ============ FAQ ============ -->
-<section class="sec" id="faq">
+<section class="sec" id="faq" data-only="sat">
   <div class="wrap faq">
     <div class="faq-head">
       <span class="note">FAQ</span>
@@ -706,12 +798,13 @@
 <footer class="on-deep">
   <div class="wrap">
     <a href="#top" class="brand" aria-label="Back to top"><span>Prep with</span><b>Abduaziz</b></a>
-    <nav aria-label="Footer"><a href="#method">Method</a><a href="#inside">Course</a><a href="#domains">Domains</a><a href="#teacher">Instructor</a><a href="#apply">Apply</a><a href="#enrolled">Students</a><a href="#faq">FAQ</a></nav>
+    <nav aria-label="Footer"><a href="#method" data-only="sat">Method</a><a href="#inside" data-only="sat">Course</a><a href="#domains" data-only="sat">Domains</a><a href="#ielts-how" data-only="ielts">How it works</a><a href="#s-vocab" data-only="ielts">Vocabulary</a><a href="#teacher">Instructor</a><a href="#apply" data-only="sat">Apply</a><a href="#enrolled" data-only="sat">Students</a><a href="#faq" data-only="sat">FAQ</a></nav>
     <span>&copy; 2026 Prep with Abduaziz &middot; <button class="linkish" id="introReplay" type="button">Watch the welcome again</button></span>
   </div>
 </footer>
 
-<div class="mbar"><span>Lessons &amp; mock tests are free</span><a class="btn btn-white btn-sm" href="#s-lessons">Start learning</a></div>
+<div class="mbar" data-only="sat"><span>Lessons &amp; mock tests are free</span><a class="btn btn-white btn-sm" href="#s-lessons">Start learning</a></div>
+<div class="mbar" data-only="ielts"><span>Cambridge vocabulary is free</span><a class="btn btn-white btn-sm" href="#s-vocab">Start learning</a></div>
 
 <script>
   /* ---------- small helpers ---------- */
@@ -1424,7 +1517,7 @@
     const nm = (S && S.name) || (A.user.displayName || '').split(' ')[0] || 'You';
     box.innerHTML = `<button class="userchip" id="userChip" type="button" aria-haspopup="menu" aria-expanded="false"><i>${esc(nm.charAt(0).toUpperCase())}</i><span>${esc(nm)}</span> &#9662;</button>
       <div class="usermenu" id="userMenu" role="menu" hidden><small>${esc(A.user.email || '')}</small>
-        <a href="#student" role="menuitem">My dashboard</a><a href="#s-progress" role="menuitem">My progress</a>
+        <a href="#student" role="menuitem">My dashboard</a><a href="#s-progress" role="menuitem" data-only="sat">My progress</a>
         ${A.isAdmin ? '<a href="#admin" role="menuitem">Admin: registered students</a>' : ''}
         <button type="button" id="navSignOut" role="menuitem">Sign out</button></div>`;
     const chip = box.querySelector('#userChip'), menu = box.querySelector('#userMenu');
@@ -1462,7 +1555,7 @@
 
   /* ===================== ROUTER ===================== */
   const VIEWS = ['student', 's-lessons', 's-practice', 's-mock', 's-homework', 's-vocab', 's-progress', 'admin'];
-  const landingEls = () => [q$('top'), document.querySelector('.mbar')];
+  const landingEls = () => [q$('top'), ...document.querySelectorAll('.mbar')];
   let sub = {};           // per-view sub state (selected lesson, active test, vocab mode)
   let tick = null;        // interval for timers
 
@@ -1486,6 +1579,22 @@
   }
   window.addEventListener('hashchange', route);
 
+  /* ---- SAT / IELTS track ---- */
+  const SAT_ONLY = ['s-lessons', 's-practice', 's-mock', 's-homework', 's-progress'];
+  function syncTrackUI() {
+    const t = getTrack();
+    document.querySelectorAll('[data-settrack]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.settrack === t)));
+  }
+  document.querySelectorAll('[data-settrack]').forEach(b => b.addEventListener('click', () => { if (getTrack() !== b.dataset.settrack) setTrack(b.dataset.settrack); }));
+  document.addEventListener('trackchange', () => {
+    syncTrackUI();
+    sub.v = null; sub.vq = '';
+    const h = location.hash.slice(1);
+    if (getTrack() === 'ielts' && SAT_ONLY.includes(h)) { location.hash = '#student'; return; }
+    if (VIEWS.includes(h)) render(h);
+  });
+  syncTrackUI();
+
   function stopTick() { if (tick) { clearInterval(tick); tick = null; } }
 
   /* study time: counts while the student area is open and visible */
@@ -1505,6 +1614,7 @@
     if (view === 'admin' && A.isAdmin) { document.querySelectorAll('#pTabs a').forEach(a => a.classList.toggle('on', a.id === 'pAdminTab')); return renderAdmin(main); }
     if (!signedIn) { renderLogin(main); return; }
     if (view === 'admin') view = 'student';
+    if (getTrack() === 'ielts' && SAT_ONLY.includes(view)) { history.replaceState(null, '', '#student'); view = 'student'; }
     document.querySelectorAll('#pTabs a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + view));
     ({ 'student': renderDash, 's-lessons': renderLessons, 's-practice': renderPractice, 's-mock': renderMockHome, 's-homework': renderHomework, 's-vocab': renderVocab, 's-progress': renderProgress }[view])(main);
   }
@@ -1527,16 +1637,21 @@
     main.innerHTML = `
       <div class="p-login">
         <div style="display:grid;gap:14px">
-          <span class="note">Free course</span>
-          <h1>Everything for your course, in one place.</h1>
-          <p class="p-sub">Lessons, practice tests, full mock tests and vocabulary tools are free for everyone. Sign in once with Google to keep your progress.</p>
-          <ul>
+          <span class="note">${getTrack() === 'ielts' ? 'IELTS · Free' : 'Free course'}</span>
+          <h1>${getTrack() === 'ielts' ? 'Your IELTS vocabulary, in one place.' : 'Everything for your course, in one place.'}</h1>
+          <p class="p-sub">${getTrack() === 'ielts' ? 'Cambridge IELTS 8–16 vocabulary with flashcards and exercises, free for everyone. Sign in once with Google to keep your progress.' : 'Lessons, practice tests, full mock tests and vocabulary tools are free for everyone. Sign in once with Google to keep your progress.'}</p>
+          ${getTrack() === 'ielts' ? `<ul>
+            <li>${icon('i-cards')}Over 4,000 words from the Cambridge IELTS 8–16 reading passages</li>
+            <li>${icon('i-play')}Sorted by book, test and passage</li>
+            <li>${icon('i-pen')}Flashcards, quizzes, fill in the blank, synonyms, spelling and matching</li>
+            <li>${icon('i-chart')}See how many words you have mastered in each book</li>
+          </ul>` : `<ul>
             <li>${icon('i-play')}8 strategy lessons with notes and worked examples</li>
             <li>${icon('i-timer')}Timed practice tests with instant explanations</li>
             <li>${icon('i-pen')}Homework you complete and send from here</li>
-            <li>${icon('i-cards')}Vocabulary flashcards and exercises: SAT Intro and Cambridge sets</li>
+            <li>${icon('i-cards')}SAT Intro vocabulary with flashcards and exercises</li>
             <li>${icon('i-chart')}Your progress, study time and score target</li>
-          </ul>
+          </ul>`}
         </div>
         <div class="form-card" id="loginCard"></div>
       </div>`;
@@ -1626,12 +1741,55 @@
     const hwSent = LESSONS.filter(l => S.hw[l.id] && S.hw[l.id].sentAt).length;
     const tests = S.attempts.length;
     const best = tests ? Math.max(...S.attempts.map(a => Math.round(a.score / a.total * 100))) : null;
-    const known = VOCAB.filter(v => S.vocab[v.w] === 'known').length + Object.values(S.cv || {}).filter(x => x === 'known').length;
-    return { lessonsDone, hwSent, tests, best, known, hours: (S.studySecs / 3600) };
+    const known = VOCAB.filter(v => S.vocab[v.w] === 'known').length;
+    const camKnownN = Object.values(S.cv || {}).filter(x => x === 'known').length;
+    return { lessonsDone, hwSent, tests, best, known, camKnownN, hours: (S.studySecs / 3600) };
   }
   function nextLesson() { return LESSONS.find(l => !S.lessons[l.id]); }
 
+  function renderIeltsDash(main) {
+    const known = Object.values(S.cv || {}).filter(x => x === 'known').length;
+    const learning = Object.values(S.cv || {}).filter(x => x === 'learning').length;
+    const books = () => {
+      if (!window.CAMV) return `<p class="p-sub" style="margin:8px 0 0">Loading your progress by book…</p>`;
+      const W = camWords();
+      return `<div class="vdecks" style="margin-top:12px;display:grid">${CAM_BOOKS.map(b => {
+        const ids = new Set(); window.CAMV.decks.forEach(k => { if (k[0] === b) k[3].forEach(i => ids.add(i)); });
+        const ws = [...ids].map(i => W[i]), kn = knownIn(ws);
+        return `<a class="vd" href="#s-vocab" data-cbook="${b}"><b>IELTS ${b}</b><small>${kn} of ${ws.length} mastered</small><span class="meter" aria-hidden="true"><i style="width:${Math.round(kn / ws.length * 100)}%"></i></span></a>`;
+      }).join('')}</div>`;
+    };
+    main.innerHTML = `
+      <div class="p-grid">
+        <div><h1>Welcome back, ${esc(S.name)}.</h1><p class="p-sub">Your IELTS vocabulary at a glance.</p></div>
+        <div class="p-k">
+          <div><b>${known}</b><span>Cambridge words mastered</span></div>
+          <div><b>${learning}</b><span>words still learning</span></div>
+          <div><b>9</b><span>Cambridge IELTS books (8–16)</span></div>
+          <div><b>${S.studySecs < 3600 ? Math.round(S.studySecs / 60) + 'm' : (S.studySecs / 3600).toFixed(1) + 'h'}</b><span>study time</span></div>
+        </div>
+        <div class="p-card">
+          <span class="note">Continue</span>
+          <h3 style="margin-top:8px">Cambridge Vocabulary</h3>
+          <p class="p-sub">Pick a book and passage, then study with flashcards and exercises.</p>
+          <div class="p-btnrow" style="margin-top:14px"><a class="btn btn-deep btn-sm" href="#s-vocab">Open vocabulary ${icon('i-arrow')}</a></div>
+        </div>
+        <div class="p-card">
+          <span class="note">Your progress by book</span>
+          <div id="ieBooks">${books()}</div>
+        </div>
+        <div class="p-card">
+          <span class="note">Need help?</span>
+          <p class="p-sub" style="margin-top:8px">Questions about IELTS or your studies?</p>
+          <a class="btn btn-outline btn-sm" style="margin-top:12px" href="${INSTRUCTOR_TG}" target="_blank" rel="noopener">${icon('i-send')}Message the instructor</a>
+        </div>
+      </div>`;
+    const wire = () => main.querySelectorAll('[data-cbook]').forEach(a => a.addEventListener('click', () => { sub.cbook = Number(a.dataset.cbook); sub.cdeck = 'all'; sub.v = null; }));
+    wire();
+    if (!window.CAMV) loadCam.run(() => { if (S && location.hash === '#student' && getTrack() === 'ielts' && q$('ieBooks')) { q$('ieBooks').innerHTML = books(); wire(); } });
+  }
   function renderDash(main) {
+    if (getTrack() === 'ielts') return renderIeltsDash(main);
     const st = stats(), nl = nextLesson(), dl = nextDeadline();
     const hwDue = LESSONS.filter(l => S.lessons[l.id] && !(S.hw[l.id] && S.hw[l.id].sentAt));
     main.innerHTML = `
@@ -1641,7 +1799,7 @@
           <div><b>${st.lessonsDone}/8</b><span>lessons completed</span></div>
           <div><b>${st.tests}</b><span>practice tests taken</span></div>
           <div><b>${st.best == null ? '—' : st.best + '%'}</b><span>best test accuracy</span></div>
-          <div><b>${st.known}</b><span>vocabulary words mastered</span></div>
+          <div><b>${st.known}/${VOCAB.length}</b><span>SAT words mastered</span></div>
         </div>
         <div class="p-2">
           <div class="p-grid">
@@ -1983,22 +2141,21 @@
   }
 
   function renderVocab(main) {
-    const set = sub.vset || 'sat';
+    sub.vset = getTrack() === 'ielts' ? 'cam' : 'sat';
+    const set = sub.vset;
     const camN = window.CAMV ? camWords().length.toLocaleString('en-US') : '4,000+';
     const head = `
-      <div><h1>Vocabulary</h1><p class="p-sub">Choose a word set, then study it with flashcards and exercises. Words you get right are marked as mastered.</p></div>
-      <div class="vsets" role="tablist" aria-label="Word set">
-        <button class="vset ${set === 'sat' ? 'on' : ''}" role="tab" aria-selected="${set === 'sat'}" data-set="sat" type="button"><span class="note">Set 1</span><b>SAT Intro</b><small>${SAT_WORDS.length} high-frequency SAT words · ${knownIn(SAT_WORDS)} mastered</small></button>
-        <button class="vset ${set === 'cam' ? 'on' : ''}" role="tab" aria-selected="${set === 'cam'}" data-set="cam" type="button"><span class="note">Set 2</span><b>Cambridge Vocabulary</b><small>${camN} words from the Cambridge IELTS 8–16 reading passages · ${camKnown()} mastered</small></button>
-      </div>`;
-    const wireHead = () => main.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => { if (sub.vset === b.dataset.set) return; sub.vset = b.dataset.set; sub.v = null; renderVocab(main); }));
+      <div><span class="note">${set === 'cam' ? 'IELTS' : 'SAT'}</span><h1 style="margin-top:6px">${set === 'cam' ? 'Cambridge Vocabulary' : 'SAT Intro Vocabulary'}</h1><p class="p-sub">${set === 'cam'
+        ? `${camN} words from the Cambridge IELTS 8–16 reading passages · ${camKnown()} mastered. Choose a book and passage, then study with flashcards and exercises.`
+        : `${SAT_WORDS.length} high-frequency SAT words · ${knownIn(SAT_WORDS)} mastered. Study them with flashcards and exercises.`}</p></div>`;
+    const wireHead = () => {};
 
     if (set === 'cam' && !window.CAMV) {
       main.innerHTML = `<div class="p-grid">${head}<div class="p-card" style="text-align:center;display:grid;gap:12px;justify-items:center;padding:36px">${loadCam.err
         ? `<p class="p-sub" style="margin:0">The Cambridge word list could not be loaded. Check your internet connection and try again.</p><button class="btn btn-deep btn-sm" id="vRetry" type="button">Try again</button>`
         : `<p class="p-sub" style="margin:0">Loading Cambridge Vocabulary…</p>`}</div></div>`;
       wireHead();
-      const again = () => loadCam.run(() => { if (S && location.hash === '#s-vocab' && (sub.vset || 'sat') === 'cam') renderVocab(main); });
+      const again = () => loadCam.run(() => { if (S && location.hash === '#s-vocab' && getTrack() === 'ielts') renderVocab(main); });
       if (q$('vRetry')) q$('vRetry').addEventListener('click', () => { loadCam.err = false; renderVocab(main); });
       else again();
       return;
@@ -2250,7 +2407,7 @@
           <div><b>${st.lessonsDone}/8</b><span>lessons completed</span></div>
           <div><b>${st.hwSent}/8</b><span>homework sent</span></div>
           <div><b>${st.hours < 1 ? Math.round(st.hours * 60) + 'm' : st.hours.toFixed(1) + 'h'}</b><span>study time in the student area</span></div>
-          <div><b>${st.known}</b><span>vocabulary words mastered</span></div>
+          <div><b>${st.known}/${VOCAB.length}</b><span>SAT words mastered</span></div>
         </div>
         <div class="p-2">
           <div class="p-card">
@@ -2933,11 +3090,19 @@
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const root = document.documentElement;
   const intro = document.getElementById('intro');
-  const SEEN = 'v800-intro-seen';
   const HELLO = 'Assalamu alaykum, dear newcomer!';
   let timers = [];
   const later = (fn, ms) => timers.push(setTimeout(fn, ms));
 
+  function finishIntro() {
+    // show everything at once and ask the question
+    timers.forEach(clearTimeout); timers = [];
+    document.getElementById('introTyped').textContent = HELLO;
+    document.querySelectorAll('#introMsg span').forEach(w => w.classList.add('on'));
+    intro.classList.add('ready');
+    const last = intro.querySelector('.intro-track.last');
+    if (last) last.focus({ preventScroll: true }); else intro.querySelector('#introChoose').setAttribute('tabindex', '-1'), intro.querySelector('#introChoose').focus({ preventScroll: true });
+  }
   function playIntro() {
     timers.forEach(clearTimeout); timers = [];
     intro.hidden = false; intro.classList.remove('leave', 'ready');
@@ -2946,31 +3111,44 @@
     const msg = document.getElementById('introMsg');
     if (!msg.dataset.split) { msg.innerHTML = msg.textContent.trim().split(/\s+/).map(w => '<span>' + w + '</span>').join(' '); msg.dataset.split = '1'; }
     const words = Array.from(msg.querySelectorAll('span')); words.forEach(w => w.classList.remove('on'));
+    // highlight the track chosen last time
+    let lastTrack = null; try { lastTrack = localStorage.getItem('v800-track'); } catch (e) {}
+    intro.querySelectorAll('.intro-track').forEach(b => b.classList.toggle('last', b.dataset.pick === lastTrack));
     // restart the CSS entrance animations of the photo and stamp
     intro.querySelectorAll('.intro-frame, .intro-badge').forEach(el => { el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; });
-    if (reduce) { typed.textContent = HELLO; words.forEach(w => w.classList.add('on')); intro.classList.add('ready'); document.getElementById('introGo').focus({ preventScroll: true }); return; }
+    if (reduce) return finishIntro();
     let i = 0;
     const type = () => {
       typed.textContent = HELLO.slice(0, ++i);
       if (i < HELLO.length) return later(type, 55);
       words.forEach((w, k) => later(() => w.classList.add('on'), 250 + k * 85));
-      later(() => { intro.classList.add('ready'); document.getElementById('introGo').focus({ preventScroll: true }); }, 450 + words.length * 85);
+      later(finishIntro, 450 + words.length * 85);
     };
     later(type, 1500);
   }
   function closeIntro() {
     timers.forEach(clearTimeout); timers = [];
-    try { localStorage.setItem(SEEN, '1'); } catch (e) {}
     const done = () => { intro.hidden = true; intro.classList.remove('leave'); root.classList.remove('intro-open'); document.body.style.overflow = ''; };
     if (reduce) return done();
     intro.classList.add('leave'); setTimeout(done, 780);
   }
-  document.getElementById('introGo').addEventListener('click', closeIntro);
-  document.getElementById('introSkip').addEventListener('click', closeIntro);
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !intro.hidden) closeIntro(); });
+  // Choosing a track sets it for the whole site, then opens that track's homepage
+  // (a student who opened a page of the same track directly stays on it).
+  const SAT_VIEWS = ['s-lessons', 's-practice', 's-mock', 's-homework', 's-progress', 'method', 'inside', 'domains', 'apply', 'enrolled', 'faq'];
+  const IELTS_VIEWS = ['ielts-how'];
+  intro.querySelectorAll('.intro-track').forEach(b => b.addEventListener('click', () => {
+    const t = b.dataset.pick, hsh = location.hash.slice(1);
+    const wrongPage = t === 'ielts' ? SAT_VIEWS.includes(hsh) : IELTS_VIEWS.includes(hsh);
+    if (wrongPage || hsh === 'top') { history.replaceState(null, '', location.pathname + location.search); window.scrollTo(0, 0); }
+    window.setTrack(t);
+    if (wrongPage) window.dispatchEvent(new HashChangeEvent('hashchange'));
+    closeIntro();
+  }));
+  document.getElementById('introSkip').addEventListener('click', finishIntro);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !intro.hidden && !intro.classList.contains('ready')) finishIntro(); });
   document.getElementById('introReplay').addEventListener('click', () => { window.scrollTo(0, 0); playIntro(); });
-  let seen = false; try { seen = localStorage.getItem(SEEN) === '1'; } catch (e) {}
-  if (!seen) playIntro();
+  // The welcome plays every time the website is opened
+  playIntro();
 
   /* scroll reveal */
   const sel = '.sec .head, .method-copy, .wk, .bx, .stack, .dm, .teacher, .enr-copy, .enr-steps li, .tg, .apply-copy, .form-card, .faq-head, .faq details, .src';
