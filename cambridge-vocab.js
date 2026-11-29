@@ -1,4 +1,4 @@
-/* 800 Verbal · Cambridge Vocabulary
+/* Prep with Abduaziz · Cambridge Vocabulary
    Words and glossary definitions from the "Boost Your Vocabulary" guides to Cambridge IELTS 8-16.
    Example sentences are original. Each word: [word, part of speech, definition, example (target in *asterisks*), synonyms|..., antonyms|...]
    Each deck: [book, test, passage, [word indexes]] */

@@ -1,6 +1,6 @@
-# 800 Verbal
+# Prep with Abduaziz
 
-SAT Reading & Writing course website: course information, online applications, and a student area with lessons, practice tests, full-length mock tests, homework, vocabulary, and progress tracking.
+SAT and IELTS preparation website: course information, online applications, and a student area with lessons, practice tests, full-length mock tests, homework, vocabulary, and progress tracking.
 
 The site is `index.html` plus a few data files (`premium-mock-*.js`, `cambridge-vocab.js`) and needs no server. It is hosted with GitHub Pages.
 

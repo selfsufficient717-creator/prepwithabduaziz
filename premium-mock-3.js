@@ -1,4 +1,4 @@
-/* 800 Verbal · Premium Mock #3 (original questions, adaptive second modules) */
+/* Prep with Abduaziz · Premium Mock #3 (original questions, adaptive second modules) */
 (function () {
   const notes = items => `<p>While researching a topic, a student has taken the following notes:</p><ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>`;
   const tbl = (cap, head, rows) => `<table><caption>${cap}</caption><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</table>`;
