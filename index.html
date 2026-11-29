@@ -674,7 +674,7 @@
         <li><span class="tg-ic"><svg><use href="#i-play"/></svg></span><span><b>Lessons</b><small>8 strategy lessons: video, key moves, common trap, worked example</small></span></li>
         <li><span class="tg-ic"><svg><use href="#i-timer"/></svg></span><span><b>Practice tests</b><small>5 timed sets with instant scores and an explanation for every question</small></span></li>
         <li><span class="tg-ic"><svg><use href="#i-pen"/></svg></span><span><b>Homework</b><small>Write answers on the site and send them to the instructor in one tap</small></span></li>
-        <li><span class="tg-ic"><svg><use href="#i-cards"/></svg></span><span><b>Vocabulary</b><small>SAT Intro (40 words) and Cambridge Vocabulary (2,500+ words): flashcards and 6 kinds of exercises</small></span></li>
+        <li><span class="tg-ic"><svg><use href="#i-cards"/></svg></span><span><b>Vocabulary</b><small>SAT Intro (40 words) and Cambridge Vocabulary (4,000+ words): flashcards and 6 kinds of exercises</small></span></li>
         <li><span class="tg-ic"><svg><use href="#i-shield"/></svg></span><span><b>Progress</b><small>Accuracy by domain, test history, study time and your score target</small></span></li>
       </ul>
       <div class="tg-foot">Works in any browser on your phone or computer. Progress is saved to your Google account.</div>
@@ -1920,7 +1920,7 @@
   /* ===================== VOCABULARY ===================== */
   // Two word sets share one set of study tools:
   //   'sat' – SAT Intro: the 40 words in VOCAB (progress in S.vocab)
-  //   'cam' – Cambridge Vocabulary: words from Cambridge IELTS 8–12, loaded on demand from cambridge-vocab.js (progress in S.cv)
+  //   'cam' – Cambridge Vocabulary: words from Cambridge IELTS 8–16, loaded on demand from cambridge-vocab.js (progress in S.cv)
   // Example sentences mark the target word with *asterisks* so it can be bolded or blanked.
   function markWord(s, w) {
     const stem = w.toLowerCase().slice(0, Math.max(4, w.length - 2));
@@ -1938,12 +1938,12 @@
     if (this.busy) return;
     this.busy = true; this.err = false;
     const sc = document.createElement('script');
-    sc.src = 'cambridge-vocab.js?v=1';
+    sc.src = 'cambridge-vocab.js?v=2';
     sc.onload = () => { this.busy = false; cb(); };
     sc.onerror = () => { this.busy = false; this.err = true; sc.remove(); cb(); };
     document.head.appendChild(sc);
   } };
-  const CAM_BOOKS = [8, 9, 10, 11, 12];
+  const CAM_BOOKS = [8, 9, 10, 11, 12, 13, 14, 15, 16];
   const vst = v => v.set === 'cam' ? (S.cv || {})[v.w] : S.vocab[v.w];
   function vmark(v, val) { if (v.set === 'cam') { S.cv = S.cv || {}; S.cv[v.w] = val; } else S.vocab[v.w] = val; save(); }
   const camKnown = () => Object.values(S.cv || {}).filter(x => x === 'known').length;
@@ -1984,12 +1984,12 @@
 
   function renderVocab(main) {
     const set = sub.vset || 'sat';
-    const camN = window.CAMV ? camWords().length.toLocaleString('en-US') : '2,500+';
+    const camN = window.CAMV ? camWords().length.toLocaleString('en-US') : '4,000+';
     const head = `
       <div><h1>Vocabulary</h1><p class="p-sub">Choose a word set, then study it with flashcards and exercises. Words you get right are marked as mastered.</p></div>
       <div class="vsets" role="tablist" aria-label="Word set">
         <button class="vset ${set === 'sat' ? 'on' : ''}" role="tab" aria-selected="${set === 'sat'}" data-set="sat" type="button"><span class="note">Set 1</span><b>SAT Intro</b><small>${SAT_WORDS.length} high-frequency SAT words · ${knownIn(SAT_WORDS)} mastered</small></button>
-        <button class="vset ${set === 'cam' ? 'on' : ''}" role="tab" aria-selected="${set === 'cam'}" data-set="cam" type="button"><span class="note">Set 2</span><b>Cambridge Vocabulary</b><small>${camN} words from the Cambridge IELTS 8–12 reading passages · ${camKnown()} mastered</small></button>
+        <button class="vset ${set === 'cam' ? 'on' : ''}" role="tab" aria-selected="${set === 'cam'}" data-set="cam" type="button"><span class="note">Set 2</span><b>Cambridge Vocabulary</b><small>${camN} words from the Cambridge IELTS 8–16 reading passages · ${camKnown()} mastered</small></button>
       </div>`;
     const wireHead = () => main.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => { if (sub.vset === b.dataset.set) return; sub.vset = b.dataset.set; sub.v = null; renderVocab(main); }));
 
