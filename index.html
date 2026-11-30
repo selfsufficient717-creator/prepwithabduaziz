@@ -430,6 +430,49 @@
   @keyframes cxup { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   @keyframes cxpop { 0% { transform: scale(.3); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
   .cx-confetti { position: fixed; inset: 0; pointer-events: none; z-index: 600; }
+  .cx-parts.three { grid-template-columns: repeat(3, 1fr); width: min(500px, 100%); }
+  .cx-body.cx-rd { grid-template-columns: 50% 10px 1fr; position: relative; }
+  .cx-pass { padding: 22px 28px 60px; overflow-y: auto; font-size: 16px; line-height: 1.65; color: #111; }
+  .cx-pass .cx-ptitle { font-size: 24px; text-align: center; margin-bottom: 6px; }
+  .cx-psub { text-align: center; font-style: italic; color: #444; margin: 0 0 16px; }
+  .cx-para { margin: 0 0 14px; }
+  .cx-plet { display: inline-block; min-width: 22px; font-weight: 800; margin-right: 6px; }
+  .cx-fn { border-top: 1px solid #ddd; margin-top: 18px; padding-top: 8px; font-size: 13px; color: #555; }
+  .cx-fn p { margin: 4px 0; }
+  .cx-split { background: #eee; cursor: col-resize; border-left: 1px solid #ddd; border-right: 1px solid #ddd; position: relative; }
+  .cx-split::after { content: "⋮"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #888; font-size: 18px; }
+  .cx-split:hover, .cx-split:focus { background: #e2e2e2; outline: none; }
+  .cx-rd .cx-main { border-right: 0; }
+  .cx-qrange { font-weight: 700; font-size: 17px; margin: 0 0 6px; color: #111; }
+  .cx-tf { margin: 12px 0 16px; }
+  .cx-tf > p { margin: 0 0 6px; }
+  .cx-tf > p b { margin-right: 6px; }
+  .cx-tfo { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cx-tfo label { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #ccc; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 14px; font-weight: 600; }
+  .cx-tfo input { accent-color: #111; }
+  .cx-tfo label:has(input:checked) { background: #111; color: #fff; border-color: #111; }
+  .cx-plain .cx-notes p { margin: 10px 0; line-height: 1.9; }
+  .cx-bank { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 14px; font-size: 14.5px; }
+  .cx-bank b { margin-right: 8px; }
+  .cx-nbtn span { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 4px; border-radius: 10px; background: #111; color: #fff; font-size: 12px; padding: 0 5px; }
+  .cx-notespop { position: absolute; top: 8px; right: 12px; width: min(320px, 90vw); max-height: 60vh; overflow-y: auto; background: #fff; border: 1px solid #ddd; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.15); padding: 14px; z-index: 20; }
+  .cx-notespop[hidden] { display: none; }
+  .cx-notespop h3 { font-size: 15px; font-weight: 700; color: #111; }
+  .cx-time.low b { color: #b91c1c; }
+  .cx-toast { position: fixed; top: 74px; left: 50%; transform: translateX(-50%); z-index: 450; background: #b91c1c; color: #fff; padding: 12px 44px 12px 18px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.25); font-size: 15px; animation: cxup .4s both; }
+  .cx-toast button { position: absolute; right: 10px; top: 8px; border: 0; background: none; color: #fff; font-size: 20px; cursor: pointer; }
+  .cx-timeup { position: absolute; inset: 0; z-index: 480; background: rgba(122,31,43,.94); display: grid; place-items: center; text-align: center; color: #fbf5ea; padding: 20px; }
+  .cx-timeup .note { color: var(--on-d-2); }
+  .cx-timeup p { font: 700 clamp(26px, 4.5vw, 44px)/1.2 var(--display); margin-top: 10px; animation: cxpop .7s cubic-bezier(.2,1.5,.4,1) both; }
+  .cx-why td { background: #fff8f4; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .cx-why p { margin: 2px 0 6px; }
+  @media (max-width: 860px) {
+    .cx-body.cx-rd { grid-template-columns: 1fr !important; grid-template-rows: 45% 8px 1fr; }
+    .cx-split { cursor: default; }
+    .cx-split::after { content: ""; }
+    .cx-pass { padding: 14px 16px; font-size: 15px; border-bottom: 1px solid #ddd; }
+    .cx-bank { grid-template-columns: repeat(2, 1fr); }
+  }
   @media (max-width: 600px) { .cx-parts { grid-template-columns: repeat(2, 1fr); } }
   .cx-left { padding: 22px 24px; border-right: 1px solid #e5e5e5; overflow-y: auto; }
   .cx-left h2 { font-size: 26px; font-weight: 800; letter-spacing: 0; margin-bottom: 14px; color: #111; }
@@ -2648,22 +2691,30 @@
 
   // ---- question rendering ----
   const gapRe = /\[\[(\d+)\]\]/g;
-  const cdiGap = q => `<span class="cx-gap"><span class="cx-qn">${q}</span><input type="text" data-q="${q}" aria-label="Question ${q}" autocomplete="off" autocapitalize="off" spellcheck="false" /></span>`;
-  const withGaps = s => String(s).replace(gapRe, (m, q) => cdiGap(Number(q)));
+  const cdiGap = (q, sel) => sel
+    ? `<span class="cx-gap"><span class="cx-qn">${q}</span><select data-q="${q}" aria-label="Question ${q}"><option value="">${q}</option>${sel.map(L => `<option>${L}</option>`).join('')}</select></span>`
+    : `<span class="cx-gap"><span class="cx-qn">${q}</span><input type="text" data-q="${q}" aria-label="Question ${q}" autocomplete="off" autocapitalize="off" spellcheck="false" /></span>`;
+  let gapSel = null;  // letters for drop-down gaps in the group being rendered
+  const withGaps = s => String(s).replace(gapRe, (m, q) => cdiGap(Number(q), gapSel));
+  function cdiPassageHTML(ps) {
+    return `<h2 class="cx-ptitle">${esc(ps.title)}</h2>${ps.sub ? `<p class="cx-psub">${esc(ps.sub)}</p>` : ''}${ps.paras.map(x => Array.isArray(x) ? `<p class="cx-para"><b class="cx-plet">${x[0]}</b>${esc(x[1])}</p>` : `<p class="cx-para">${esc(x)}</p>`).join('')}${(ps.notes || []).length ? `<div class="cx-fn">${ps.notes.map(n => `<p>${esc(n)}</p>`).join('')}</div>` : ''}`;
+  }
   function cdiGroupHTML(g) {
+    gapSel = g.select || null;
     const head = `<div class="cx-gh"><h3>Questions ${g.from}${g.to > g.from ? '–' + g.to : ''}</h3>${g.lead ? `<p>${g.lead}</p>` : ''}${g.rule ? `<p>${g.rule}</p>` : ''}</div>`;
     if (g.type === 'table') return `${head}<div class="cx-box"><h4>${esc(g.title || '')}</h4><div class="cx-tablewrap"><table class="cx-table"><tr>${g.head.map(c => `<th>${c}</th>`).join('')}</tr>${g.rows.map(r => `<tr>${r.map(c => `<td>${withGaps(c)}</td>`).join('')}</tr>`).join('')}</table></div></div>`;
     if (g.type === 'form') return `${head}<div class="cx-box"><h4>${esc(g.title || '')}</h4><table class="cx-form">${g.rows.map(r => `<tr><td>${r[0]}</td><td>${withGaps(r[1])}</td></tr>`).join('')}</table></div>`;
-    if (g.type === 'notes') return `${head}<div class="cx-box">${g.title ? `<h4>${esc(g.title)}</h4>` : ''}<div class="cx-notes">${g.lines.map(l => {
+    if (g.type === 'choice') return `${head}${g.items.map(it => `<div class="cx-tf" id="cxq${it.q}"><p><b>${it.q}</b> ${esc(it.t)}</p><div class="cx-tfo">${g.opts.map(o => `<label><input type="radio" name="cx${it.q}" data-q="${it.q}" value="${o}" /><span>${o}</span></label>`).join('')}</div></div>`).join('')}`;
+    if (g.type === 'notes') return `${head}<div class="cx-box ${g.plain ? 'cx-plain' : ''}">${g.title ? `<h4>${esc(g.title)}</h4>` : ''}<div class="cx-notes">${g.lines.map(l => {
       if (typeof l === 'string') return `<p>${withGaps(l)}</p>`;
       if (l.h) return `<p class="cx-nh">${esc(l.h)}</p>`;
       if (l.sub) return `<p class="cx-ns">${esc(l.sub)}</p>`;
       if (l.grid) return `<table class="cx-grid">${l.grid.map(r => `<tr>${r.map(c => `<td>${withGaps(c)}</td>`).join('')}</tr>`).join('')}</table>`;
       return `<p class="cx-li" style="--ind:${l.indent || 0}">${withGaps(l.t)}</p>`;
-    }).join('')}</div></div>`;
+    }).join('')}</div></div>${g.bank ? `<div class="cx-box cx-bank">${Object.entries(g.bank).map(([L, w]) => `<span><b>${L}</b> ${esc(w)}</span>`).join('')}</div>` : ''}`;
     if (g.type === 'mcq') return `${head}${g.title ? `<h4 class="cx-title">${esc(g.title)}</h4>` : ''}${g.qs.map(x => `<div class="cx-mcq" id="cxq${x.q}"><p><b>${x.q}</b> ${esc(x.t)}</p>${x.o.map((o, i) => { const L = 'ABCDEFG'[i]; return `<label class="cx-opt"><input type="radio" name="cx${x.q}" data-q="${x.q}" value="${L}" /><span><b>${L}</b> ${esc(o)}</span></label>`; }).join('')}</div>`).join('')}`;
     if (g.type === 'multi') return `${head}<div class="cx-mcq" id="cxq${g.from}"><p><b>${g.from}–${g.to}</b> ${g.t}</p>${Object.entries(g.o).map(([L, o]) => `<label class="cx-opt"><input type="checkbox" data-m="${g.from}" data-pick="${g.pick}" value="${L}" /><span><b>${L}</b> ${esc(o)}</span></label>`).join('')}</div>`;
-    if (g.type === 'match') return `${head}<div class="cx-box cx-mbox">${g.boxTitle ? `<h4>${esc(g.boxTitle)}</h4>` : ''}${Object.entries(g.o).map(([L, o]) => `<p><b>${L}</b> ${esc(o)}</p>`).join('')}</div>${g.title ? `<h4 class="cx-title" style="text-align:left">${esc(g.title)}</h4>` : ''}${g.items.map(it => `<div class="cx-mrow" id="cxq${it.q}"><b>${it.q}</b><span>${esc(it.t)}</span><select data-q="${it.q}" aria-label="Question ${it.q}"><option value="">${it.q}</option>${Object.keys(g.o).map(L => `<option>${L}</option>`).join('')}</select></div>`).join('')}`;
+    if (g.type === 'match') return `${head}${g.noBox ? '' : `<div class="cx-box cx-mbox">`}${g.boxTitle ? `<h4>${esc(g.boxTitle)}</h4>` : ''}${g.noBox ? '' : `${Object.entries(g.o).map(([L, o]) => `<p><b>${L}</b> ${esc(o)}</p>`).join('')}</div>`}${g.title ? `<h4 class="cx-title" style="text-align:left">${esc(g.title)}</h4>` : ''}${g.items.map(it => `<div class="cx-mrow" id="cxq${it.q}"><b>${it.q}</b><span>${esc(it.t)}</span><select data-q="${it.q}" aria-label="Question ${it.q}"><option value="">${it.q}</option>${Object.keys(g.o).map(L => `<option>${L}</option>`).join('')}</select></div>`).join('')}`;
     return '';
   }
 
@@ -2671,7 +2722,7 @@
   function renderCdi(main) {
     if (!window.CDI_TESTS) {
       main.innerHTML = `<div class="p-card" style="text-align:center;padding:36px"><p class="p-sub" style="margin:0">Loading CDI Materials…</p></div>`;
-      const sc = document.createElement('script'); sc.src = 'cdi-tests.js?v=3';
+      const sc = document.createElement('script'); sc.src = 'cdi-tests.js?v=4';
       sc.onload = () => { if (location.hash === '#s-cdi') renderCdi(main); };
       sc.onerror = () => { main.innerHTML = `<div class="p-card" style="text-align:center;padding:36px"><p class="p-sub">CDI Materials could not be loaded. Check your connection and reload the page.</p></div>`; };
       document.head.appendChild(sc); return;
@@ -2681,10 +2732,10 @@
     const card = t => {
       const tries = S.cdi[t.id] || [], best = tries.length ? Math.max(...tries.map(a => a.band)) : null;
       const n = t.parts.reduce((s, p) => s + (p.range[1] - p.range[0] + 1), 0);
-      const mins = Math.round((t.parts.reduce((s, p) => s + p.dur, 0) + (t.finalCheck || 0)) / 60);
+      const mins = t.skill === 'reading' ? Math.round(t.time / 60) : Math.round((t.parts.reduce((s, p) => s + p.dur, 0) + (t.finalCheck || 0)) / 60);
       return `<article class="p-card cdi-card">
         <div style="display:flex;justify-content:space-between;gap:12px;align-items:start;flex-wrap:wrap">
-          <div><span class="note">${t.skill === 'listening' ? 'Listening' : 'Reading'} · ${t.parts.length} parts</span><h3 style="margin-top:6px;font-size:22px">${esc(t.title)}</h3><p class="p-sub" style="margin:4px 0 0;font-size:13.5px">${n} questions · about ${mins} minutes</p></div>
+          <div><span class="note">${t.skill === 'listening' ? `Listening · ${t.parts.length} parts` : `Academic Reading · ${t.parts.length} passages`}</span><h3 style="margin-top:6px;font-size:22px">${esc(t.title)}</h3><p class="p-sub" style="margin:4px 0 0;font-size:13.5px">${n} questions · ${t.skill === 'reading' ? '' : 'about '}${mins} minutes</p></div>
           ${best != null ? `<span class="tag ok">Best band ${fmtBand(best)}</span>` : ''}
         </div>
         <div class="p-btnrow" style="margin-top:14px">
@@ -2722,7 +2773,13 @@
         <div class="cx-introcard">
           <span class="note">IELTS ${t.skill === 'listening' ? 'Listening' : 'Reading'} · Computer-delivered practice</span>
           <h2>${esc(t.title)}</h2>
-          <ul>
+          ${t.skill === 'reading' ? `<ul>
+            <li>There are <b>3 passages</b> and <b>40 questions</b>. You have <b>60 minutes</b>, and the timer starts as soon as you press Start.</li>
+            <li>The passage is on the left and the questions on the right. Drag the divider in the middle to make either side wider.</li>
+            <li>Use the passage buttons at the bottom to move between passages. Your answers are kept.</li>
+            <li><b>Highlight and take notes:</b> select any words in the passage or the questions, then choose a colour or add a note. Open your notes with the <b>Notes</b> button at the top.</li>
+            <li>You will get a reminder when 5 minutes are left. When the time is up, your answers are submitted and marked automatically.</li>
+          </ul>` : `<ul>
             <li>There are <b>4 parts</b> and <b>40 questions</b>. The recording starts as soon as you press Start and plays <b>once only</b>, as in the real test.</li>
             <li>Before each part you will have time to read the questions, and after each part time to check your answers.</li>
             <li>After Part 4 you have 30 seconds to check Part 4, then <b>2 minutes</b> to check all your answers. The test then ends and is marked automatically.</li>
@@ -2730,7 +2787,7 @@
             <li><b>Highlight and take notes:</b> select any words, then choose a colour or add a note. Your notes appear in the panel on the right.</li>
             <li>Please use headphones and keep this tab open until the end.</li>
           </ul>
-          <label class="cx-vol">Volume <input type="range" id="cxVol0" min="0" max="1" step="0.05" value="0.9" /></label>
+          <label class="cx-vol">Volume <input type="range" id="cxVol0" min="0" max="1" step="0.05" value="0.9" /></label>`}
           <div class="p-btnrow" style="justify-content:center;margin-top:8px">
             <button class="btn btn-outline btn-sm" type="button" id="cxCancel">Cancel</button>
             <button class="btn btn-deep" type="button" id="cxGo">Start the test ${icon('i-arrow')}</button>
@@ -2738,10 +2795,17 @@
         </div>
       </div>`;
     q$('cxCancel').addEventListener('click', cdiClose);
-    q$('cxGo').addEventListener('click', () => cdiStart(t, main, Number(q$('cxVol0').value)));
+    q$('cxGo').addEventListener('click', () => cdiStart(t, main, q$('cxVol0') ? Number(q$('cxVol0').value) : 1));
   }
 
   function cdiStart(t, main, vol) {
+    if (t.skill === 'reading') {
+      CX = { t, main, reading: true, part: 0, view: 0, ans: {}, notes: {}, hlSeq: 0, phase: 'reading', timer: null, startedAt: Date.now(), endAt: Date.now() + t.time * 1000, warned: false };
+      window.addEventListener('beforeunload', cdiLeaveGuard);
+      cdiBuild(); cdiShow(0);
+      CX.timer = setInterval(cdiTick, 500);
+      return;
+    }
     const audio = new Audio();
     audio.preload = 'auto'; audio.volume = vol;
     CX = { t, main, audio, part: 0, view: 0, ans: {}, notes: {}, hlSeq: 0, phase: 'audio', timer: null, startedAt: Date.now() };
@@ -2766,6 +2830,7 @@
   }
   function cdiRemaining() {
     const t = CX.t;
+    if (CX.reading) return Math.max(0, Math.ceil((CX.endAt - Date.now()) / 1000));
     if (CX.phase === 'final') return Math.max(0, Math.ceil((CX.finalEnd - Date.now()) / 1000));
     const cur = t.parts[CX.part], curLeft = Math.max(0, (CX.audio.duration || cur.dur) - (CX.audio.currentTime || 0));
     return Math.ceil(curLeft + t.parts.slice(CX.part + 1).reduce((s, p) => s + p.dur, 0) + (t.finalCheck || 120));
@@ -2775,6 +2840,21 @@
     const left = cdiRemaining();
     const tm = q$('cxTime'); if (tm) tm.textContent = mmss(left);
     if (CX.phase === 'final') { const f = q$('cxFinal'); if (f) f.textContent = mmss(left); if (left <= 0) cdiSubmit(); }
+    if (CX.reading) {
+      if (left <= 300 && !CX.warned) { CX.warned = true; if (tm) tm.parentNode.classList.add('low'); cdiToast('<b>5 minutes left.</b> Check that every question has an answer.'); }
+      if (left <= 0 && !CX.timeUp) {
+        CX.timeUp = true; clearInterval(CX.timer);
+        const ov = document.createElement('div'); ov.className = 'cx-timeup';
+        ov.innerHTML = `<div><span class="note">Time is up</span><p>You are almost there - now let's check your answers!</p></div>`;
+        q$('cx').appendChild(ov);
+        setTimeout(cdiSubmit, 2600);
+      }
+    }
+  }
+  function cdiToast(html) {
+    const el = document.createElement('div'); el.className = 'cx-toast'; el.setAttribute('role', 'alert'); el.innerHTML = html + '<button type="button" aria-label="Close">×</button>';
+    q$('cx').appendChild(el);
+    const kill = () => el.remove(); el.querySelector('button').addEventListener('click', kill); setTimeout(kill, 9000);
   }
   const cdiAnswered = (t, ans) => { let n = 0; cdiGroups(t).forEach(g => { if (g.type === 'multi') n += Math.min((ans['m' + g.from] || []).length, g.to - g.from + 1); else for (let q = g.from; q <= g.to; q++) if (String(ans[q] || '').trim()) n++; }); return n; };
   function cdiPartDone(p) { let n = 0; cdiGroups(CX.t).filter(g => g.part === p.n).forEach(g => { if (g.type === 'multi') n += Math.min((CX.ans['m' + g.from] || []).length, g.to - g.from + 1); else for (let q = g.from; q <= g.to; q++) if (String(CX.ans[q] || '').trim()) n++; }); return n; }
@@ -2782,6 +2862,32 @@
   // Build the whole test once, so answers, highlights and notes stay when moving between parts
   function cdiBuild() {
     const el = q$('cx'), t = CX.t;
+    if (CX.reading) {
+      el.innerHTML = `
+      <header class="cx-top">
+        <div><b>IELTS Academic Reading</b><span>${esc(t.title)} · ${esc((S && S.name) || 'Candidate')}</span></div>
+        <button type="button" class="cx-end cx-nbtn" id="cxNotesBtn" aria-expanded="false">Notes <span id="cxNoteN">0</span></button>
+        <div class="cx-time"><span>Time left</span><b id="cxTime">${mmss(cdiRemaining())}</b></div>
+        <button type="button" class="cx-end" id="cxEnd">Finish test</button>
+      </header>
+      <div class="cx-body cx-rd" id="cxRoot">
+        <section class="cx-pass" id="cxP">${t.parts.map((p, i) => `<div class="cx-part" data-part="${i}" ${i ? 'hidden' : ''}>${cdiPassageHTML(p.passage)}</div>`).join('')}</section>
+        <div class="cx-split" id="cxSplit" role="separator" aria-label="Drag to resize" tabindex="0"></div>
+        <section class="cx-main" id="cxQ">${t.parts.map((p, i) => `<div class="cx-part" data-part="${i}" ${i ? 'hidden' : ''}><p class="cx-qrange">Questions ${p.range[0]}–${p.range[1]}</p>${p.groups.map(g => `<div class="cx-group">${cdiGroupHTML(Object.assign({ part: p.n }, g))}</div>`).join('')}</div>`).join('')}</section>
+        <div class="cx-notespop" id="cxNotesPop" hidden><h3>My notes</h3><p class="cx-hint">Select words in the passage or questions to highlight them or add a note.</p><ul id="cxNotes"></ul></div>
+      </div>
+      <nav class="cx-nav" aria-label="Passages">${t.parts.map((p, i) => `<button type="button" data-view="${i}"><b>Passage ${p.n}</b><small>0 of ${p.range[1] - p.range[0] + 1}</small><i class="cx-dot" hidden></i></button>`).join('')}</nav>`;
+      cdiWire(el);
+      q$('cxNotesBtn').addEventListener('click', () => { const pop = q$('cxNotesPop'); pop.hidden = !pop.hidden; q$('cxNotesBtn').setAttribute('aria-expanded', String(!pop.hidden)); });
+      // drag the divider to resize the two sides
+      const split = q$('cxSplit'), root = q$('cxRoot');
+      const setW = x => { const r = root.getBoundingClientRect(); const pct = Math.min(75, Math.max(25, (x - r.left) / r.width * 100)); root.style.gridTemplateColumns = `${pct}% 10px 1fr`; };
+      split.addEventListener('pointerdown', e => { split.setPointerCapture(e.pointerId); const mv = ev => setW(ev.clientX); const up = () => { split.removeEventListener('pointermove', mv); split.removeEventListener('pointerup', up); }; split.addEventListener('pointermove', mv); split.addEventListener('pointerup', up); });
+      split.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { const r = q$('cxP').getBoundingClientRect(); setW(r.right + (e.key === 'ArrowLeft' ? -30 : 30)); } });
+      CX.hlRoot = root; cdiHlInit(root); cdiNotesList();
+      q$('cxP').addEventListener('scroll', cdiHideTools); q$('cxQ').addEventListener('scroll', cdiHideTools);
+      return;
+    }
     el.innerHTML = `
       <header class="cx-top">
         <div><b>IELTS ${t.skill === 'listening' ? 'Listening' : 'Reading'}</b><span>${esc(t.title)} · ${esc((S && S.name) || 'Candidate')}</span></div>
@@ -2797,6 +2903,12 @@
         </aside>
       </div>
       <nav class="cx-nav" aria-label="Parts">${t.parts.map((p, i) => `<button type="button" data-view="${i}"><b>Part ${p.n}</b><small>0 of ${p.range[1] - p.range[0] + 1}</small><i class="cx-dot" hidden title="Playing"></i></button>`).join('')}</nav>`;
+    cdiWire(el);
+    CX.hlRoot = q$('cxQ'); cdiHlInit(q$('cxQ'));
+    cdiNotesList();
+  }
+  function cdiWire(el) {
+    const t = CX.t;
     // answers
     el.querySelectorAll('input[type=text][data-q]').forEach(i => i.addEventListener('input', () => { CX.ans[i.dataset.q] = i.value; cdiNavCounts(); }));
     el.querySelectorAll('input[type=radio][data-q]').forEach(i => i.addEventListener('change', () => { CX.ans[i.dataset.q] = i.value; cdiNavCounts(); }));
@@ -2808,24 +2920,23 @@
       CX.ans[k] = cur; cdiNavCounts();
     }));
     el.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => cdiShow(Number(b.dataset.view))));
-    q$('cxVol').addEventListener('input', e => { CX.audio.volume = Number(e.target.value); });
+    if (q$('cxVol')) q$('cxVol').addEventListener('input', e => { CX.audio.volume = Number(e.target.value); });
     q$('cxEnd').addEventListener('click', () => {
       const left = 40 - cdiAnswered(t, CX.ans);
       if (confirm(`Finish the test now?${left ? ` You have ${left} unanswered question${left === 1 ? '' : 's'}.` : ''} Your answers will be marked.`)) cdiSubmit();
     });
-    cdiHlInit(q$('cxQ'));
-    cdiNotesList();
   }
   function cdiShow(i) {
     if (!CX) return;
     CX.view = i;
     q$('cx').querySelectorAll('.cx-part').forEach(d => { d.hidden = Number(d.dataset.part) !== i; });
-    q$('cxQ').scrollTop = 0;
+    q$('cxQ').scrollTop = 0; if (q$('cxP')) q$('cxP').scrollTop = 0;
     cdiHideTools();
     cdiNavCounts(); cdiStatus();
   }
   function cdiStatus() {
     if (!CX) return;
+    if (CX.reading) { q$('cx').querySelectorAll('[data-view]').forEach(b => b.classList.toggle('on', Number(b.dataset.view) === CX.view)); return; }
     const t = CX.t, vp = t.parts[CX.view], playing = t.parts[CX.part], box = q$('cxStatus');
     if (!box) return;
     box.innerHTML = `
@@ -2888,7 +2999,7 @@
   }
   // Wrap the selected text in highlight marks (one mark per text node, so it works across lines and tags)
   function cdiWrap(range, color) {
-    const root = q$('cxQ'), id = 'h' + (++CX.hlSeq), nodes = [];
+    const root = CX.hlRoot, id = 'h' + (++CX.hlSeq), nodes = [];
     const walker = document.createTreeWalker(range.commonAncestorContainer.nodeType === 3 ? range.commonAncestorContainer.parentNode : range.commonAncestorContainer, NodeFilter.SHOW_TEXT);
     let n; while ((n = walker.nextNode())) { if (range.intersectsNode(n) && n.nodeValue.trim() && !n.parentNode.closest('input,select,option,textarea,.cx-qn') && root.contains(n)) nodes.push(n); }
     if (!nodes.length) return null;
@@ -2905,7 +3016,7 @@
     });
     return root.querySelector(`mark[data-hl="${id}"]`) ? id : (nodes[0].parentNode.closest('mark.hl') || {}).dataset?.hl || null;
   }
-  const cdiMarks = id => Array.from(q$('cxQ').querySelectorAll(`mark[data-hl="${id}"]`));
+  const cdiMarks = id => Array.from(CX.hlRoot.querySelectorAll(`mark[data-hl="${id}"]`));
   function cdiRecolor(id, color) { cdiMarks(id).forEach(m => { m.className = 'hl hl-' + color + (CX.notes[id] ? ' has-note' : ''); }); }
   function cdiUnwrap(id) {
     cdiMarks(id).forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); p.normalize(); });
@@ -2938,7 +3049,8 @@
   function cdiNotesList() {
     const ul = q$('cxNotes'); if (!ul) return;
     const items = Object.entries(CX.notes);
-    ul.innerHTML = items.length ? items.map(([id, n]) => `<li><button type="button" data-goto="${id}"><small>Part ${CX.t.parts[n.part].n} · “${esc(n.quote.slice(0, 40))}${n.quote.length > 40 ? '…' : ''}”</small><span>${esc(n.text)}</span></button></li>`).join('') : '';
+    if (q$('cxNoteN')) q$('cxNoteN').textContent = items.length;
+    ul.innerHTML = items.length ? items.map(([id, n]) => `<li><button type="button" data-goto="${id}"><small>${CX.reading ? 'Passage' : 'Part'} ${CX.t.parts[n.part].n} · “${esc(n.quote.slice(0, 40))}${n.quote.length > 40 ? '…' : ''}”</small><span>${esc(n.text)}</span></button></li>`).join('') : '';
     ul.querySelectorAll('[data-goto]').forEach(b => b.addEventListener('click', () => {
       const n = CX.notes[b.dataset.goto]; if (!n) return;
       if (CX.view !== n.part) cdiShow(n.part);
@@ -2949,7 +3061,7 @@
   function cdiSubmit() {
     if (!CX) return;
     const { t, main, ans } = CX;
-    clearInterval(CX.timer); CX.audio.pause(); CX.audio.removeAttribute('src');
+    clearInterval(CX.timer); if (CX.audio) { CX.audio.pause(); CX.audio.removeAttribute('src'); }
     const m = cdiMark(t, ans);
     S.cdi = S.cdi || {}; S.cdi[t.id] = S.cdi[t.id] || [];
     const at = new Date().toISOString();
@@ -2992,9 +3104,24 @@
     const fresh = sub.cdiResult.fresh; sub.cdiResult.fresh = false;
     const m = cdiMark(t, att.ans);
     const hasScriptAll = t.script && Object.values(t.script).some(Boolean);
-    const hasScript = q => { const p = t.parts.find(pp => q >= pp.range[0] && q <= pp.range[1]); return p && t.script && t.script[p.n] && t.script[p.n].includes('[[' + q + ':'); };
-    const rows = p => { const out = []; for (let q = p.range[0]; q <= p.range[1]; q++) { const r = m.res[q]; out.push(`<tr class="${r.ok ? 'ok' : 'no'}"><td><b>${q}</b></td><td>${r.given ? esc(r.given) : '<span class="cx-empty">no answer</span>'}</td><td>${r.ok ? '<span class="cx-tick">✓ Correct</span>' : `<span class="cx-cross">✗</span> ${esc(r.correct)}`}</td><td>${hasScript(q) ? `<a href="#cxa${q}" class="cx-find" data-find="${q}">Show in audioscript</a>` : ''}</td></tr>`); } return out.join(''); };
+    const reading = t.skill === 'reading', ex = t.explain || {};
+    const total = t.parts.reduce((s, p) => s + p.range[1] - p.range[0] + 1, 0), psize = p => p.range[1] - p.range[0] + 1;
+    const hasScript = q => { if (reading) return !!ex[q]; const p = t.parts.find(pp => q >= pp.range[0] && q <= pp.range[1]); return p && t.script && t.script[p.n] && t.script[p.n].includes('[[' + q + ':'); };
+    const why = (q, r) => { const e = ex[q]; if (!e) return ''; const w = e.w || {}; const g = String(r.given || '').trim(); const k = Object.keys(w).find(x => x !== '*' && cdiNorm(x) === cdiNorm(g)); const wrong = !g ? 'You did not answer this question.' : (k ? w[k] : (w['*'] || '')); return `<tr class="cx-why"><td></td><td colspan="3">${wrong ? `<p><b>Why “${esc(g || '—')}” is wrong:</b> ${esc(wrong)}</p>` : ''}<p><b>Why “${esc(r.correct)}” is right:</b> ${esc(e.r)}</p></td></tr>`; };
+    const rows = p => { const out = []; for (let q = p.range[0]; q <= p.range[1]; q++) { const r = m.res[q]; out.push(`<tr class="${r.ok ? 'ok' : 'no'}"><td><b>${q}</b></td><td>${r.given ? esc(r.given) : '<span class="cx-empty">no answer</span>'}</td><td>${r.ok ? '<span class="cx-tick">✓ Correct</span>' : `<span class="cx-cross">✗</span> ${esc(r.correct)}`}</td><td>${!r.ok && hasScript(q) ? `<a href="#cxa${q}" class="cx-find" data-find="${q}">${reading ? 'Show in passage' : 'Show in audioscript'}</a>` : (!reading && hasScript(q) ? `<a href="#cxa${q}" class="cx-find" data-find="${q}">Show in audioscript</a>` : '')}</td></tr>`); if (reading && !r.ok) out.push(why(q, r)); } return out.join(''); };
     const partScore = p => { let n = 0; for (let q = p.range[0]; q <= p.range[1]; q++) if (m.res[q].ok) n++; return n; };
+    // passages with the evidence for each wrong answer highlighted
+    const passageReview = p => {
+      const txtParas = p.passage.paras.map(x => Array.isArray(x) ? x : [null, x]);
+      const qs = []; for (let q = p.range[0]; q <= p.range[1]; q++) if (!m.res[q].ok && ex[q]) qs.push(q);
+      return txtParas.map(([L, s]) => {
+        const spans = qs.map(q => ({ q, i: s.indexOf(ex[q].ev), n: ex[q].ev.length })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i);
+        let out = '', pos = 0;
+        spans.forEach(sp => { if (sp.i < pos) { out = out.replace(/<\/mark>$/, `<sup>${sp.q}</sup></mark>`); return; } out += esc(s.slice(pos, sp.i)) + `<mark class="cx-ans miss" id="cxa${sp.q}"><sup>${sp.q}</sup>${esc(s.slice(sp.i, sp.i + sp.n))}</mark>`; pos = sp.i + sp.n; });
+        out += esc(s.slice(pos));
+        return `<p>${L ? `<b class="cx-plet">${L}</b>` : ''}${out}</p>`;
+      }).join('');
+    };
     main.innerHTML = `
       <div class="p-grid">
         <div><a href="#s-cdi" class="p-link" id="cxBackList">← CDI Materials</a></div>
@@ -3002,13 +3129,15 @@
           <span class="note">${esc(t.title)} · ${esc(fmtDay(att.at))}</span>
           <p class="cx-cheer">${cdiCheer(m.band)}</p>
           <div class="cx-band"><small>Band score</small><b id="cxBandNum">${fmtBand(m.band)}</b></div>
-          <p class="cx-raw"><b>${m.raw}</b> of 40 correct answers</p>
-          <div class="cx-parts">${t.parts.map(p => { const s = partScore(p); return `<div><span>Part ${p.n}</span><b>${s}<small>/10</small></b><i style="--w:${s * 10}%"></i></div>`; }).join('')}</div>
+          <p class="cx-raw"><b>${m.raw}</b> of ${total} correct answers</p>
+          <div class="cx-parts ${t.parts.length === 3 ? 'three' : ''}">${t.parts.map(p => { const s = partScore(p); return `<div><span>${reading ? 'Passage' : 'Part'} ${p.n}</span><b>${s}<small>/${psize(p)}</small></b><i style="--w:${Math.round(s / psize(p) * 100)}%"></i></div>`; }).join('')}</div>
         </div>
-        <div class="p-card"><h3>Answer analysis</h3><p class="p-sub" style="margin:4px 0 12px">Correct answers are ticked. For each wrong answer you can see the right one${hasScriptAll ? ', and where the speaker gives it in the audioscript' : ''}.</p>
-          ${t.parts.map(p => `<h4 class="cx-ph">Part ${p.n} · ${partScore(p)}/10</h4><div class="cx-tablewrap"><table class="cx-res"><tr><th>Q</th><th>Your answer</th><th>Result</th><th></th></tr>${rows(p)}</table></div>`).join('')}
+        <div class="p-card"><h3>Answer analysis</h3><p class="p-sub" style="margin:4px 0 12px">${reading ? 'Correct answers are ticked. For each wrong answer you can see the right one, a short explanation, and where the answer is in the passage.' : `Correct answers are ticked. For each wrong answer you can see the right one${hasScriptAll ? ', and where the speaker gives it in the audioscript' : ''}.`}</p>
+          ${t.parts.map(p => `<h4 class="cx-ph">${reading ? 'Passage' : 'Part'} ${p.n} · ${partScore(p)}/${psize(p)}</h4><div class="cx-tablewrap"><table class="cx-res"><tr><th>Q</th><th>Your answer</th><th>Result</th><th></th></tr>${rows(p)}</table></div>`).join('')}
         </div>
-        ${hasScriptAll ? `<div class="p-card"><h3>Audioscript</h3><p class="p-sub" style="margin:4px 0 0">Numbered highlights show where each answer is spoken. Answers you missed are marked in red; key vocabulary is highlighted.</p>
+        ${reading && m.raw < total ? `<div class="p-card"><h3>Passages</h3><p class="p-sub" style="margin:4px 0 0">The highlighted words show where the answers you missed are found.</p>
+          ${t.parts.map(p => `<h4 class="cx-ph">Passage ${p.n}: ${esc(p.passage.title)}</h4><div class="cx-script">${passageReview(p)}</div>`).join('')}</div>` : ''}
+        ${!reading && hasScriptAll ? `<div class="p-card"><h3>Audioscript</h3><p class="p-sub" style="margin:4px 0 0">Numbered highlights show where each answer is spoken. Answers you missed are marked in red; key vocabulary is highlighted.</p>
           ${t.parts.filter(p => t.script[p.n]).map(p => `<h4 class="cx-ph">Part ${p.n}</h4><div class="cx-script"><p>${cdiScript(t.script[p.n], m.res)}</p></div>`).join('')}</div>` : ''}
         <div class="p-btnrow"><button class="btn btn-deep btn-sm" type="button" id="cxAgain">Take the test again</button><a class="btn btn-outline btn-sm" href="#s-cdi" id="cxBackList2">Back to CDI Materials</a></div>
       </div>`;

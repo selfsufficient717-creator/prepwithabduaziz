@@ -317,5 +317,779 @@ window.CDI_TESTS = [
       3: "Now turn to section three on page four.\n\nSection 3. You will hear two sports physiotherapy students called John and Cath preparing a joint presentation on foot injuries in sports players. First, you have some time to look at questions 21 to 26 on page 4.\n\nNow listen carefully and answer questions 21 to 26.\n\nI've had a look at your draft presentation plan and compared it with mine Cath and we seem to have the {{same basic structure}}.\n\nWe've both included the same three main sections that's the anatomy of the foot, the injuries and the treatment and we've organized our presentations {{in the same way}} but the [[21:types of sports we've chosen to illustrate the possible injuries aren't the same]].\n\nI'll deal with the anatomy bit. I've got notes and a handout on that from Professor Gilligan's lecture. Oh I was hoping to do that. I've downloaded some useful stuff.\n\nI do think we should [[22:limit this section]] though. We don't want to spend much time on anatomy when the main focus is on the treatment.\n\nThat's true but in the last section maybe the two of us could [[23:show how some of these therapies actually work]]. I could be the patient and you could do the treatment.\n\nMmm good idea because it's {{hard to find pictures}} as injuries are mostly internal. It would be good to hear some {{first-hand accounts}} from injured athletes too. Yeah but we don't have time. No.\n\nShould we then discuss different types of heel injury? It's worth pointing out that these [[24:vary enormously in how bad they are]].\n\nIt might be just a pulled muscle or a bone injury which needs surgery. Sometimes only an expert can tell the difference. Excellent. I'll do the slides on that. Leave that one to me.\n\nNow what about causes of heel injuries?\n\nWell it's easy enough to list them overuse, improper footwear. Yes. Incorrect running style. They're all relevant but for simplicity let's just [[25:pick one cause]].\n\nSay stuff about changing your training habits suddenly. You mean like suddenly doing a lot of mountain training? Yes. That's a good idea.\n\nAnd there was research on that in the latest edition of Physiogeneral. Wasn't there?\n\nProfessor Gilligan recommended it to us. Great. You can leave the bit on stretching techniques to me. I really like all that stuff. So what's going to be your approach there?\n\nWell I'll summarise all the various techniques with visual support and then I'll make the point that the stretching should be carefully managed.\n\nObviously you have to be careful not to over stretch and to stretch only when your muscles are warmed up. Otherwise you could [[26:do yourself more harm than good]].\n\nIt's also important that on a supervised programme stretching is later on combined with balance exercises which stretch and also strengthen the muscles. Okay then.\n\nBefore you hear the rest of the discussion you have some time to look at questions 27 to 30 on page 5. Now listen and answer questions 27 to 30.\n\nIt's always useful to have some information on case studies at the end in case we're short of material. Did you manage to find anything? Yes.\n\nA female runner in her 30s talking about her treatment for a swollen heel. Initially she rested the injury. [[28:This did help to reduce the swelling]] although it was still a little bit uncomfortable.\n\nThen she applied an {{ice pack}} to the injury twice a day. Did that work? Well she persisted with this treatment for the first month but decided {{it wasn't helping}}.\n\nAfter this period she was shown how to use deep tissue massage techniques and was surprised at [[27:how much freedom of movement this created]] in her foot. Wasn't she having ultrasound treatment?\n\nYes she was having sessions at the hospital but she remained {{unconvinced}} about its value. She felt the same about the balancing exercises she was prescribed.\n\nOkay that's interesting. I looked at the aftercare program of a male sprinter who was allowed to do some sports activity as part of his rehabilitation.\n\nAfter four months of treatment he did some light running on grass wearing shoes that gave plenty of support to his injured heel. So it didn't hurt.\n\nWell he found the heel was {{sore afterwards}} and the same happened with some jumping exercises he was asked to try. Did he go to the gym and use weights?\n\nYes after a few weeks and [[29:if he used light weights he could train without pain]]. He also tried cycling and [[30:found this beneficial]] as his foot was not making contact with the ground.\n\nHe expected a similar result with swimming but found the repetitive kicking motion was actually {{aggravating the injury}}.\n\nWell both these case studies have failed.\n\nThat is the end of section three. You now have half a minute to check your answers.",
       4: "Now turn to section four on page six.\n\nSection 4. You will hear part of a lecture on the ways that supermarkets use layout to increase sales.\n\nFirst, you have some time to look at questions 31 to 40 on pages 6 and 7.\n\nNow listen carefully and answer questions 31 to 40.\n\nWe've been looking at marketing techniques which influence buying decisions.\n\nSome of these techniques are related to the way the products are presented in the store.\n\nFor supermarkets, the store layout is not as random as it seems.\n\nDecisions have to be made about the arrangement of the aisles where the customers walk, and the shelves and so on where the products are displayed.\n\nThe most common layout pattern is the grid layout, where parallel aisles are arranged in a rectangular pattern.\n\nSupermarkets like this layout as it allows them to utilize floor space efficiently by providing the greatest amount of display space proportionate to aisle space.\n\nAlso, this layout helps to manage [[31:traffic flow]] as it encourages people to all walk in one direction.\n\nThe main weaknesses of the grid layout are the monotony of rows of aisles, and the fact that it is easier for customers to [[32:rush]] through the supermarket without lingering.\n\nAnother layout pattern used by supermarkets is known as the freeform.\n\nHere, displays and aisles are arranged in a [[33:random]] pattern.\n\nThe good thing about this layout is that customers tend to spend more [[34:time]] in the store as they wander about looking for different products.\n\nIts main weakness is the inefficient use of space, which means it is less [[35:cost-effective]].\n\nThen we have the boutique layout, where everything is organized around a food specialty, such as the bakery.\n\nThe advantage of this layout is that it divides parts of the store into [[36:smaller areas]], which may be distinguished by changes in flooring or displays.\n\nA further advantage is that this style of layout is attractive to shoppers.\n\nSpace, however, is not used economically, and it is therefore expensive.\n\nThe choice of location of particular types of items in the store is also important.\n\nA supermarket's design aims to direct customers to the store's side and rear walls.\n\nItems typically displayed along the rear length of the store include meat and dairy products, since these appear on the grocery list of the majority of shoppers.\n\nThis means shoppers must pass by a large number of other items to get to them.\n\nItems which consumers tend to [[37:spend more time considering before buying]], such as cosmetics, are usually placed away from the busy areas so that people can look at them in comfort without feeling rushed.\n\nProducts placed at the end of aisles are clearly visible, and therefore these locations provide a greater opportunity for shoppers to view the products.\n\nConsumers tend to assume that items on display at the end of an aisle are {{on sale}}, but this is often not the case.\n\nIn fact, supermarket managers often place [[38:products which are not selling quickly enough]] in these positions.\n\nThe placement of products on shelves is very carefully planned.\n\nSupermarket executives use computer-generated plans to help them place products on shelves in a way that ensures consumers spend more.\n\nThe eye level of the average woman is 1m 60cm off the floor, which is the height of the middle shelves, so [[39:the things which cost more]] are placed here, while cheaper products are placed on higher or lower shelves.\n\nOnly items targeted at children break this rule. They are placed on the {{lowest shelves}}.\n\nSupermarkets also use a range of other marketing techniques to encourage consumers to spend more.\n\nIt's no accident that in nearly every supermarket, the fruit and vegetable department is the first shoppers come to as they enter the store.\n\nThese, together with flowers, produce [[40:a greater profit than any other department]].\n\nAfter complaints from parents, many supermarkets no longer place popular products aimed at children on the shelves next to the checkout.\n\nInstead, you are most likely to find products aimed at {{impulse buyers}}, such as chocolate, magazines and other treats here.\n\nMany supermarkets have also expanded into non-food areas such as clothing, entertainment and stationery.\n\nThese products often find...\n\nThat is the end of section 4.\n\nYou now have half a minute to check your answers."
     }
+  },
+  {
+   "id": "reading-1",
+   "skill": "reading",
+   "title": "Reading Test 1",
+   "time": 3600,
+   "parts": [
+    {
+     "n": 1,
+     "range": [
+      1,
+      13
+     ],
+     "passage": {
+      "title": "The development of the silk industry",
+      "sub": "Silk, a natural fibre produced by a particular worm called a silkworm, has been used in clothing for many centuries.",
+      "paras": [
+       "When silk was first discovered in China over 4,500 years ago, it was reserved exclusively for the use of the emperor, his close relations and the very highest of his dignitaries. Within the palace, the emperor is believed to have worn a robe of white silk; outside, he, his principal wife, and the heir to the throne wore yellow, the colour of the earth.",
+       "Gradually silk came into more general use, and the various classes of Chinese society began wearing tunics of silk. As well as being used for clothing and decoration, silk was quite quickly put to industrial use, and rapidly became one of the principal elements of the Chinese economy. It was used in the production of musical instruments, as string for fishing, and even as the world’s first luxury paper. Eventually even the common people were able to wear garments of silk.",
+       "During the Han dynasty (206 BC-220 AD), silk ceased to be a mere fabric and became a form of currency. Farmers paid their taxes in grain and silk, and silk was used to pay civil servants and to reward subjects for outstanding services. Values were calculated in lengths of silk as they had previously been calculated in weight of gold. Before long, silk became a currency used in trade with foreign countries, which continued into the Tang dynasty (616-907 AD). It is possible that this added importance was the result of a major increase in production. Silk also found its way so thoroughly into the Chinese language that 230 of the 5,000 most common characters of Mandarin* have 'silk' as their key component. Silk became a precious commodity, highly sought after by other countries from an early date, and it is believed that the silk trade actually existed before the Silk Road† was officially opened in the second century BC. An Egyptian mummy with a silk thread in her hair, dating from 1070 BC, has been discovered in the village of Deir el Medina near the Valley of the Kings, and is probably the earliest evidence of the silk trade. During the second century BC, the Chinese emperor Han Wu Di’s ambassadors travelled as far west as Persia and Mesopotamia, bearing gifts including silks. A range of important finds of Chinese silks have also been made along the Silk Road. One of the most dramatic of these finds was some Tang silk discovered in 1900. It is believed that around 1015 AD Buddhist monks, possibly alarmed by the threat of invasion by Tibetan people, had sealed more than ten thousand manuscripts and silk paintings, silk banners and textiles in caves near Dunhuang, a trading station on the Silk Road in north-west China.",
+       "Some historians believe the first Europeans to set eyes upon the fabulous fabric were the Roman legions of Marcus Licinius Crassus, Governor of Syria. According to certain accounts of the period, at an important battle near the Euphrates River in 53 BC, the Roman soldiers were so startled by the bright silken banners of the enemy that they fled in panic. Yet, within decades Chinese silks were widely worn by the rich and noble families of Rome. The Roman Emperor Heliogabalus (218-222 AD) wore nothing but silk. By 380 AD, the Roman historian Marcellinnus Ammianus reported that the use of silk, which was once confined to the nobility, has now spread to all classes without distinction - even to the lowest. The desire for silk continued to increase over the centuries. Despite this demand, the price of silk remained very high.",
+       "In spite of their secrecy about production methods, the Chinese eventually lost their monopoly on silk production. Knowledge of silk production methods reached Korea around 200 BC, when waves of Chinese immigrants arrived there. Shortly after 300 AD, it travelled westward, and the cultivation of the silkworm was established in India.",
+       "Around 550 AD silk production reached the Middle East. Records indicate that two monks from Constantinople (modern-day Istanbul), capital of the Byzantine Empire, appeared at their emperor's court with silkworm eggs which they had obtained secretly, and hidden in their hollow bamboo walking sticks. Under their supervision the eggs hatched into worms, and the worms spun silk threads. Byzantium was in the silk business at last. The Byzantine church and state created imperial workshops, monopolising production and keeping the secret to themselves. This allowed a silk industry to be established, undercutting the market for ordinary-grade Chinese silk. However, high quality silk textiles, woven in China especially for the Middle Eastern market, continued to achieve high prices in the West, and trade along the Silk Road continued as before. By the sixth century the Persians, too, had mastered the art of silk weaving, developing their own rich patterns and techniques. But it wasn’t until the 13th century that Italy began silk production, with the introduction of 2,000 skilled silk weavers from Constantinople. Eventually, silk production became widespread throughout Europe.",
+       "World silk production has approximately doubled during the last 30 years in spite of man-made fibres replacing certain uses of silk. Before this period, China and Japan were the two main producers, together manufacturing more than 50 per cent of world production each year. After the late 1970s, however, China dramatically increased its silk production, and once again became the world’s leading producer."
+      ],
+      "notes": [
+       "* Mandarin: a group of related Chinese dialects which have been recognised as the ‘national language’ since the early 20th century",
+       "† Silk Road: an ancient trade route between China and the Mediterranean Sea"
+      ]
+     },
+     "groups": [
+      {
+       "type": "notes",
+       "from": 1,
+       "to": 7,
+       "lead": "Complete the notes below.",
+       "rule": "Choose <b>ONE WORD ONLY</b> from the passage for each answer.",
+       "title": "Chinese silk",
+       "lines": [
+        {
+         "h": "Early Uses"
+        },
+        {
+         "sub": "Clothing"
+        },
+        {
+         "indent": 1,
+         "t": "at first, silk only available to Chinese of high rank"
+        },
+        {
+         "indent": 1,
+         "t": "emperor wore [[1]] silk indoors"
+        },
+        {
+         "sub": "In industry"
+        },
+        {
+         "indent": 1,
+         "t": "silk items included parts of musical instruments, fishing strings and [[2]]"
+        },
+        {
+         "sub": "Currency"
+        },
+        {
+         "indent": 1,
+         "t": "silk was used as payment of [[3]] as well as for wages and rewards"
+        },
+        {
+         "indent": 1,
+         "t": "silk replaced [[4]] as a unit of value"
+        },
+        {
+         "indent": 1,
+         "t": "silk soon used as payment in [[5]] trade"
+        },
+        {
+         "h": "Evidence of silk trade"
+        },
+        {
+         "sub": "1070 BC, Egypt:"
+        },
+        {
+         "indent": 1,
+         "t": "hair of a [[6]] contained silk"
+        },
+        {
+         "sub": "2nd century BC, Persia and Mesopotamia:"
+        },
+        {
+         "indent": 1,
+         "t": "gifts of silk were presented by Chinese ambassadors"
+        },
+        {
+         "sub": "1015 AD, north-west China:"
+        },
+        {
+         "indent": 1,
+         "t": "silk objects were hidden inside [[7]]"
+        }
+       ]
+      },
+      {
+       "type": "choice",
+       "from": 8,
+       "to": 13,
+       "opts": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+       ],
+       "lead": "Do the following statements agree with the information given in Reading Passage 1? Choose <b>TRUE</b> if the statement agrees with the information, <b>FALSE</b> if the statement contradicts the information, or <b>NOT GIVEN</b> if there is no information on this.",
+       "items": [
+        {
+         "q": 8,
+         "t": "Their first sight of silk created fear among Roman soldiers."
+        },
+        {
+         "q": 9,
+         "t": "The quality of Chinese silk imported by the early Romans varied widely."
+        },
+        {
+         "q": 10,
+         "t": "The Byzantine emperor first acquired silkworm eggs from the Chinese emperor."
+        },
+        {
+         "q": 11,
+         "t": "The price of high-grade Chinese silk fell due to competition from Middle-Eastern producers."
+        },
+        {
+         "q": 12,
+         "t": "Silk was produced in the Middle East several centuries before it was produced in Europe."
+        },
+        {
+         "q": 13,
+         "t": "Global silk production has declined in recent years."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "range": [
+      14,
+      26
+     ],
+     "passage": {
+      "title": "The discovery of a baby mammoth",
+      "sub": "A near-perfect frozen mammoth offers clues to a great vanished species",
+      "paras": [
+       [
+        "A",
+        "On a May morning in 2007, on the Yamal Peninsula in northwestern Siberia, a Nenets reindeer herder named Yuri Khudi stood on a sandbar on the Yuribey River, looking carefully at a diminutive corpse. Although he'd never seen such an animal before, Khudi had seen many mammoth tusks, the thick corkscrew shafts that his people found each summer, and this persuaded him the corpse was a baby mammoth. It was eerily well preserved. Apart from its missing hair and toenails, it was perfectly intact. Khudi realised the find might be significant and he knew he couldn't just return home and forget all about it. He therefore decided to travel to the small town of Yar Sale to consult an old friend named Kirill Serotetto. His friend took him to meet the director of the local museum, who persuaded the local authorities to fly Khudi and Serotetto back to the Yuribey River to collect the baby mammoth."
+       ],
+       [
+        "B",
+        "Mammoths became extinct between 14,000 and 10,000 years ago and since the extinctions coincided with the end of the most recent Ice age, many researchers believe that the primary cause of the great die-off was the sharp rise in temperature, which dramatically altered the vegetation. ‘We have strong evidence that the temperature rise played a significant part in their extinction,’ says Adrian Lister, a palaeontologist and mammoth expert at London's Natural History Museum. ‘In Eurasia, the timing of the two events matches closely.' The extinctions also coincided, however, with the arrival of modern humans. In addition to exploiting mammoths for food, they used their bones and tusks to make weapons, tools, and even dwellings. Some scientists believe humans were as much to blame as the temperature rise for the great die-off. Some say they caused it."
+       ],
+       [
+        "C",
+        "The body of the baby mammoth was eventually sent to the St Petersburg Zoological Museum in Russia. Alexei Tikhonov, the museum's director, was one of the first scientists to view the baby, a female. According to Tikhonov, Khudi had rescued ‘the best preserved mammoth to come down to us from the Ice Age’, and he gratefully named her Lyuba, after Khudi's wife. Tikhonov knew that no-one would be more excited by the find than Dan Fisher, an American colleague at the University of Michigan who had spent 30 years researching the lives of mammoths. Tikhonov invited Fisher, along with Bernard Buigues, a French mammoth hunter, to come and view the baby mammoth. Fisher and Buigues had examined other specimens together, including infants, but these had been in a relatively poor state. Lyuba was another story entirely. Other than the missing hair and toenails, the only flaw in her pristine appearance was a curious dent above the trunk."
+       ],
+       [
+        "D",
+        "Fisher was particularly excited about one specific part of Lyuba's anatomy: her milk tusks. Through his career, Fisher has taken hundreds of tusk samples. Most of these came from the Great Lakes region of North America, and his research showed that these animals continued to thrive, despite the late Pleistocene* temperature change. On the other hand, to Fisher the tusks often revealed telltale evidence of human hunting. His samples frequently came from animals that had died in the autumn, when they should have been at their peak after summer grazing, and less likely to die of natural causes, but also when humans would have been most eager to stockpile meat for the coming winter. He has done limited work in Siberia, but his analysis of tusks from Wrangel Island, off the coast of Siberia, suggests the same conclusion."
+       ],
+       [
+        "E",
+        "In December 2007, Buigues arranged for the specimen to be transported to Japan to undergo a CT scan by Naoki Suzuki of the Jikei University School of Medicine. The test confirmed her skeleton was undamaged, and her internal organs seemed largely intact. It also showed that the end of her trunk, and her throat, mouth, and windpipe were filled with dense sediment. Six months later, in a laboratory in St Petersburg, Fisher, Buigues, Suzuki, Tikhonov and other colleagues began a three-day series of tests on Lyuba. During these, Fisher noted a dense mix of clay and sand in her trunk, mouth and throat, which had been indicated earlier by the scan. In fact, the sediment in Lyuba's trunk was packed so tightly that Fisher saw it as a possible explanation for the dent above her trunk. If she was frantically fighting for breath and inhaled convulsively, perhaps a partial vacuum was created in the base of her trunk, which would have flattened surrounding soft tissue. To Fisher, the circumstances of Lyuba's death were clear: she had asphyxiated. Suzuki, however, proposed a different interpretation, seeing more evidence for drowning than asphyxiation."
+       ],
+       [
+        "F",
+        "Studies are ongoing, but Lyuba has begun to shed the secrets of her short life and some clues to the fate of her kind. Her good general health was shown in the record of her dental development, a confirmation for Fisher that dental research is useful for evaluating health and thus key to investigating the causes of mammoth extinction. Analysis of her well-preserved DNA has revealed that she belonged to a distinct population of Mammuthus primigenius and that, soon after her time, another population migrating to Siberia from North America would take their place. Finally, Lyuba's premolars and tusks revealed that she had been born in late spring and was only a month old when she died."
+       ]
+      ],
+      "notes": [
+       "* Pleistocene era: the time between roughly 2.6 million years ago and 10,000 years ago"
+      ]
+     },
+     "groups": [
+      {
+       "type": "match",
+       "from": 14,
+       "to": 18,
+       "lead": "Reading Passage 2 has six paragraphs, <b>A–F</b>. Which paragraph contains the following information? Choose the correct letter, <b>A–F</b>.",
+       "o": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+       },
+       "noBox": true,
+       "items": [
+        {
+         "q": 14,
+         "t": "similarities between studies of mammoth remains from different parts of the world"
+        },
+        {
+         "q": 15,
+         "t": "details of the uses to which mammoth body parts were put"
+        },
+        {
+         "q": 16,
+         "t": "a theory that accounts for the damage to Lyuba’s face"
+        },
+        {
+         "q": 17,
+         "t": "an explanation of how an individual was able to identify a small corpse"
+        },
+        {
+         "q": 18,
+         "t": "a comparison between Lyuba and other young mammoth corpses"
+        }
+       ]
+      },
+      {
+       "type": "match",
+       "from": 19,
+       "to": 23,
+       "lead": "Look at the following statements and the list of people below. Match each statement with the correct person, <b>A–G</b>.<br><b>NB</b> You may use any letter more than once.",
+       "boxTitle": "List of People",
+       "o": {
+        "A": "Yuri Khudi",
+        "B": "Kirill Serotetto",
+        "C": "Adrian Lister",
+        "D": "Alexei Tikhonov",
+        "E": "Dan Fisher",
+        "F": "Bernard Buigues",
+        "G": "Naoki Suzuki"
+       },
+       "items": [
+        {
+         "q": 19,
+         "t": "The indications are that mammoths died as a result of climate change."
+        },
+        {
+         "q": 20,
+         "t": "Teeth analysis is important in discovering why mammoths died out."
+        },
+        {
+         "q": 21,
+         "t": "The corpse of the baby mammoth is in better condition than any other that has been discovered."
+        },
+        {
+         "q": 22,
+         "t": "It would be a mistake to ignore the baby mammoth’s discovery, because of its potential importance."
+        },
+        {
+         "q": 23,
+         "t": "Mammoths often died at a time of year when they should have been in good physical condition."
+        }
+       ]
+      },
+      {
+       "type": "notes",
+       "from": 24,
+       "to": 26,
+       "lead": "Complete the sentences below.",
+       "rule": "Choose <b>NO MORE THAN TWO WORDS</b> from the passage for each answer.",
+       "plain": true,
+       "lines": [
+        "<b>24</b> Some researchers say that a marked rise in temperature impacted on mammoths by changing the type of [[24]] available.",
+        "<b>25</b> Fisher concluded that many of the mammoth tusks he looked at displayed signs of [[25]].",
+        "<b>26</b> Not long after Lyuba’s death, the <i>Mammuthus primigenius</i> group she belonged to was replaced by another group that came from [[26]]."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "range": [
+      27,
+      40
+     ],
+     "passage": {
+      "title": "What makes a musical expert?",
+      "sub": "How does someone become expert in music? And is it really possible to have a ‘talent’ for music?",
+      "paras": [
+       "Does that class of people acknowledged to be musical experts just have more of the same basic skills we are all endowed with, or do they have a set of abilities - or neural structures -that are totally different from those of the rest of us? Are high levels of musical achievement simply the result of training and practice, or are they based on innate brain structure - what we refer to as ‘talent’? Talent can be defined as something that originates in genetic structures and that is identifiable by trained people who can recognize its existence before a person has achieved exceptional levels of performance. The emphasis on early identification means that to investigate it, we study the development of skills in children.",
+       "It is evident that some children acquire skills more rapidly than others: the age of onset for walking and talking varies widely, even between children in the same household. There may be genetic factors at work, but these are closely linked with other factors - with a presumably environmental component - such as motivation and family dynamics. Similar factors can influence musical development and can mask the contribution of genetics to musical ability.",
+       "Brain studies, so far, haven’t been of much use in sorting out the issues. Gottfried Schlaug at Harvard collected brain scans of individuals with absolute pitch* (AP) and showed that a region in the brain called the planum temporale is larger in these people than in others. This suggests that the planum is involved in AP, but it’s not clear if it starts out larger in people who eventually acquire AP, or if the acquisition of AP makes the planum increase in size.",
+       "Results of research into the areas of the brain involved in skilled motor movement are more conclusive. Studies of violin players have shown that the region of the brain responsible for controlling the movement of the left hand (the hand that requires greater precision in violin playing) increases in size as a result of practice. We do not know yet if the propensity for increase pre-exists in some people and not others.",
+       "The evidence against talent comes from research on how much training the experts do. Like experts in mathematics, chess, or sports, experts in music require lengthy periods of instruction and practice. In several studies, the very best music students were found to have practiced more than twice as much as the others. In another study, students were secretly divided into two groups based on teachers’ perceptions of their talent. Several years later, it was found that the students who achieved the highest performance ratings had practiced the most, irrespective of which ‘talent’ group they had been assigned to, suggesting that practice does not merely correlate with achievement, but causes it.",
+       "Anders Ericsson, at Florida State University, approaches the topic of musical expertise as a general problem in cognitive psychology. He takes as a starting point the assumption that there are certain issues involved in becoming an expert at anything; that we can learn about musical expertise by studying expert chess players, athletes, artists, mathematicians, as well as the musicians themselves. The emerging picture from such studies is that ten thousand hours of practice is required to achieve the level of mastery associated with being a world-class expert - in anything. In study after study, of composers, ice skaters, concert pianists, chess players and master criminals, this number comes up again and again. Someone would do this amount of practice if they practiced, for example, roughly 20 hours a week for ten years. Of course, this does not address why some people do not seem to get anywhere when they practice, and why some people get more out of their practice sessions than others. But no-one has yet found a case in which true world-class expertise was accomplished in less time. It seems that it takes the brain this long to assimilate all that it needs to know to achieve true mastery.",
+       "The ten-thousand-hour theory is consistent with what we know about how the brain learns. Learning requires the assimilation and consolidation of information in neural tissue. The more experiences we have with something, the stronger the memory/learning trace for that experience becomes. Although people differ in how long it takes them to consolidate information neurally, it remains true that increased practice leads to a greater number of neural traces, which create stronger memory representation.",
+       "The classic rebuttal to this theory goes something like this: ‘What about Mozart? I hear that he composed his first symphony at the age of four!’ First, there is a factual error here: Mozart did not write it until he was eight. Still, this is unusual, to say the least. However, this early work received little acclaim and was not performed very often. In fact, the only reason we know about it is because the child who wrote it grew up to become Mozart. And Mozart had an expert teacher in his father, who was renowned as a teacher of musicians all over Europe. We do not know how much Mozart practiced, but if he started at age two and worked thirty-two hours a week (quite possible, given that his father was a stern taskmaster) he would have made his ten thousand hours by the time he composed his first symphony. This does not mean that there are no genetic factors involved in Mozart's greatness, but that inborn traits may not be the only cause."
+      ],
+      "notes": [
+       "* individuals with absolute pitch: people who can identify or sing any musical note correctly without help"
+      ]
+     },
+     "groups": [
+      {
+       "type": "mcq",
+       "from": 27,
+       "to": 30,
+       "lead": "Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.",
+       "qs": [
+        {
+         "q": 27,
+         "t": "In the first paragraph, the writer suggests that a musician who is talented is someone",
+         "o": [
+          "who is aware of being set apart from other people.",
+          "whose brain structure is unlike that of other people.",
+          "who can perform extremely well in early childhood.",
+          "whose essential skills are more varied than those of ordinary people."
+         ]
+        },
+        {
+         "q": 28,
+         "t": "According to the writer, what is unclear about the findings of Gottfried Schlaug?",
+         "o": [
+          "which part of the brain is linked to a particular musical skill",
+          "which type of musical skill leads to the greatest change in the brain",
+          "whether a feature of the brain is a cause or an effect of a musical skill",
+          "whether the acquisition of a musical skill is easier for some people than others"
+         ]
+        },
+        {
+         "q": 29,
+         "t": "According to the writer, what has been established by studies of violin players?",
+         "o": [
+          "Changes may occur in the brain following violin practice.",
+          "Left-handed violinists have a different brain structure from other people.",
+          "A violinist’s hand size is not due to practice but to genetic factors.",
+          "Violinists are born with brains that have a particular structure."
+         ]
+        },
+        {
+         "q": 30,
+         "t": "According to the writer, findings on the amount of practice done by expert musicians suggest that",
+         "o": [
+          "talent may have little to do with expertise.",
+          "practice may actually prevent the development of talent.",
+          "talent may not be recognised by teachers.",
+          "expertise may be related to quality of instruction."
+         ]
+        }
+       ]
+      },
+      {
+       "type": "choice",
+       "from": 31,
+       "to": 36,
+       "opts": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+       ],
+       "lead": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose <b>YES</b> if the statement agrees with the claims of the writer, <b>NO</b> if the statement contradicts the claims of the writer, or <b>NOT GIVEN</b> if it is impossible to say what the writer thinks about this.",
+       "items": [
+        {
+         "q": 31,
+         "t": "Anders Ericsson’s work with cognitive psychology has influenced other researchers."
+        },
+        {
+         "q": 32,
+         "t": "Different areas of expertise seem to have one specific thing in common."
+        },
+        {
+         "q": 33,
+         "t": "In order to be useful, practice must be carried out regularly every day."
+        },
+        {
+         "q": 34,
+         "t": "Anyone who practises for long enough can reach the level of a world-class expert."
+        },
+        {
+         "q": 35,
+         "t": "Occasionally, someone can become an expert at global level with fewer than 10,000 hours’ practice."
+        },
+        {
+         "q": 36,
+         "t": "Existing knowledge of learning and cognitive skills supports the importance of practice."
+        }
+       ]
+      },
+      {
+       "type": "notes",
+       "from": 37,
+       "to": 40,
+       "lead": "Complete the summary using the list of words, <b>A–J</b>, below. Choose the correct letter, <b>A–J</b>.",
+       "title": "Mozart",
+       "plain": true,
+       "select": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+       ],
+       "bank": {
+        "A": "popular",
+        "B": "artistic",
+        "C": "completed",
+        "D": "eight",
+        "E": "tuition",
+        "F": "encouragement",
+        "G": "inherited",
+        "H": "four",
+        "I": "practice",
+        "J": "two"
+       },
+       "lines": [
+        "The case of Mozart could be quoted as evidence against the 10,000-hour-practice theory. However, the writer points out that the young Mozart received a lot of [[37]] from his father, and that the symphony he wrote at the age of [[38]] was not [[39]] and may be of only academic interest. The case therefore supports the view that expertise is not solely the result of [[40]] characteristics."
+       ]
+      }
+     ]
+    }
+   ],
+   "key": {
+    "1": "white",
+    "2": "paper",
+    "3": "(the) taxes/tax",
+    "4": "gold",
+    "5": "foreign",
+    "6": "(a) mummy",
+    "7": "(the) caves/cave",
+    "8": "TRUE",
+    "9": "NOT GIVEN",
+    "10": "FALSE",
+    "11": "FALSE",
+    "12": "TRUE",
+    "13": "FALSE",
+    "14": "D",
+    "15": "B",
+    "16": "E",
+    "17": "A",
+    "18": "C",
+    "19": "C",
+    "20": "E",
+    "21": "D",
+    "22": "A",
+    "23": "E",
+    "24": "(the) vegetation/vegetable",
+    "25": "human hunting",
+    "26": "(the) North America/North American",
+    "27": "C",
+    "28": "C",
+    "29": "A",
+    "30": "A",
+    "31": "NOT GIVEN",
+    "32": "YES",
+    "33": "NOT GIVEN",
+    "34": "NO",
+    "35": "NO",
+    "36": "YES",
+    "37": "E",
+    "38": "D",
+    "39": "A",
+    "40": "G"
+   },
+   "explain": {
+    "1": {
+     "ev": "worn a robe of white silk",
+     "r": "Inside the palace (= indoors) the emperor wore a robe of white silk.",
+     "w": {
+      "yellow": "Yellow is what he wore outside the palace, not indoors.",
+      "*": "The question asks about indoors; the passage says the emperor wore white silk “within the palace”."
+     }
+    },
+    "2": {
+     "ev": "even as the world’s first luxury paper",
+     "r": "The list of industrial uses is musical instruments, fishing string and “the world’s first luxury paper”.",
+     "w": {
+      "*": "The third industrial use in the list is paper."
+     }
+    },
+    "3": {
+     "ev": "Farmers paid their taxes in grain and silk",
+     "r": "Silk was used to pay taxes (“Farmers paid their taxes in grain and silk”), as well as wages and rewards.",
+     "w": {
+      "grain": "Grain was another way of paying taxes; the gap needs what silk was used to pay, i.e. taxes.",
+      "*": "Silk was a payment of taxes: “Farmers paid their taxes in grain and silk”."
+     }
+    },
+    "4": {
+     "ev": "as they had previously been calculated in weight of gold",
+     "r": "Values were measured in lengths of silk where they had “previously been calculated in weight of gold”, so silk replaced gold.",
+     "w": {
+      "*": "Silk took over from gold as the unit of value."
+     }
+    },
+    "5": {
+     "ev": "a currency used in trade with foreign countries",
+     "r": "Silk became “a currency used in trade with foreign countries”, i.e. foreign trade.",
+     "w": {
+      "*": "The passage says silk was used in trade with foreign countries."
+     }
+    },
+    "6": {
+     "ev": "An Egyptian mummy with a silk thread in her hair",
+     "r": "The 1070 BC evidence is “an Egyptian mummy with a silk thread in her hair”.",
+     "w": {
+      "*": "The silk was found in the hair of an Egyptian mummy."
+     }
+    },
+    "7": {
+     "ev": "textiles in caves near Dunhuang",
+     "r": "Around 1015 AD monks sealed manuscripts, silk paintings and textiles in caves near Dunhuang.",
+     "w": {
+      "*": "The objects were hidden in caves near Dunhuang."
+     }
+    },
+    "8": {
+     "ev": "were so startled by the bright silken banners of the enemy that they fled in panic",
+     "r": "The Roman soldiers were “so startled” by the silk banners that “they fled in panic”, so the silk did create fear.",
+     "w": {
+      "FALSE": "The passage supports the statement: the soldiers fled in panic.",
+      "NOT GIVEN": "The information is given: the soldiers were startled and fled in panic."
+     }
+    },
+    "9": {
+     "ev": "within decades Chinese silks were widely worn by the rich and noble families of Rome",
+     "r": "The passage says silk was widely worn in Rome, but says nothing about its quality varying.",
+     "w": {
+      "TRUE": "Nothing in the passage mentions differences in the quality of the silk.",
+      "FALSE": "The passage does not say the quality was consistent either; quality is not discussed at all."
+     }
+    },
+    "10": {
+     "ev": "silkworm eggs which they had obtained secretly",
+     "r": "Two monks from Constantinople brought the eggs, which they had “obtained secretly”, not from the Chinese emperor.",
+     "w": {
+      "TRUE": "The eggs came from two monks who obtained them secretly, not from the Chinese emperor.",
+      "NOT GIVEN": "The passage does say where the eggs came from: two monks obtained them secretly."
+     }
+    },
+    "11": {
+     "ev": "continued to achieve high prices in the West",
+     "r": "Only ordinary-grade Chinese silk was undercut; high-quality silk “continued to achieve high prices”.",
+     "w": {
+      "TRUE": "The Middle-Eastern industry undercut only ordinary-grade silk; high-grade silk kept its high price.",
+      "NOT GIVEN": "The passage does say what happened to the price of high-grade silk: it stayed high."
+     }
+    },
+    "12": {
+     "ev": "it wasn’t until the 13th century that Italy began silk production",
+     "r": "Silk production reached the Middle East around 550 AD, but Italy did not start until the 13th century, several centuries later.",
+     "w": {
+      "FALSE": "The dates support the statement: about 550 AD in the Middle East, the 13th century in Europe.",
+      "NOT GIVEN": "Both dates are given: about 550 AD for the Middle East and the 13th century for Italy."
+     }
+    },
+    "13": {
+     "ev": "World silk production has approximately doubled during the last 30 years",
+     "r": "World silk production has “approximately doubled” in the last 30 years, so it has grown, not declined.",
+     "w": {
+      "TRUE": "Production has doubled, which is the opposite of declining.",
+      "NOT GIVEN": "The passage gives the information: production has approximately doubled."
+     }
+    },
+    "14": {
+     "ev": "his analysis of tusks from Wrangel Island, off the coast of Siberia, suggests the same conclusion",
+     "r": "Paragraph D compares Fisher’s North American tusk samples with tusks from Wrangel Island, which “suggests the same conclusion”.",
+     "w": {
+      "*": "The similarity between findings from North America and Siberia is in paragraph D."
+     }
+    },
+    "15": {
+     "ev": "they used their bones and tusks to make weapons, tools, and even dwellings",
+     "r": "Paragraph B says humans used mammoth bones and tusks for weapons, tools and dwellings.",
+     "w": {
+      "*": "The uses of bones and tusks are listed in paragraph B."
+     }
+    },
+    "16": {
+     "ev": "Fisher saw it as a possible explanation for the dent above her trunk",
+     "r": "Paragraph E gives Fisher’s theory: the packed sediment explains the dent above her trunk (the damage to her face).",
+     "w": {
+      "C": "Paragraph C only mentions the dent; the theory explaining it is in paragraph E.",
+      "*": "The theory that explains the dent is in paragraph E."
+     }
+    },
+    "17": {
+     "ev": "this persuaded him the corpse was a baby mammoth",
+     "r": "Paragraph A explains that Khudi recognised the corpse because he had seen many mammoth tusks.",
+     "w": {
+      "*": "How Khudi identified the corpse is explained in paragraph A."
+     }
+    },
+    "18": {
+     "ev": "but these had been in a relatively poor state",
+     "r": "Paragraph C says other infant specimens had been in a poor state, while Lyuba was “another story entirely”.",
+     "w": {
+      "*": "The comparison with other infant mammoths is in paragraph C."
+     }
+    },
+    "19": {
+     "ev": "We have strong evidence that the temperature rise played a significant part in their extinction",
+     "r": "Adrian Lister says there is strong evidence that the temperature rise played a significant part in the extinction.",
+     "w": {
+      "*": "It is Adrian Lister (C) who links the extinction to the temperature rise."
+     }
+    },
+    "20": {
+     "ev": "dental research is useful for evaluating health and thus key to investigating the causes of mammoth extinction",
+     "r": "For Fisher, dental research is “key to investigating the causes of mammoth extinction”.",
+     "w": {
+      "*": "It is Dan Fisher (E) who sees dental research as key."
+     }
+    },
+    "21": {
+     "ev": "the best preserved mammoth to come down to us from the Ice Age",
+     "r": "Tikhonov called Lyuba “the best preserved mammoth to come down to us from the Ice Age”.",
+     "w": {
+      "A": "Khudi found the mammoth, but it was Tikhonov who said it was the best preserved.",
+      "*": "This opinion is Alexei Tikhonov’s (D)."
+     }
+    },
+    "22": {
+     "ev": "Khudi realised the find might be significant",
+     "r": "Khudi realised the find might be significant and knew he couldn’t just go home and forget about it.",
+     "w": {
+      "*": "It is Yuri Khudi (A) who felt he could not ignore the find."
+     }
+    },
+    "23": {
+     "ev": "when they should have been at their peak after summer grazing",
+     "r": "Fisher’s samples often came from animals that died in autumn, when they should have been at their peak.",
+     "w": {
+      "*": "This finding comes from Dan Fisher’s (E) tusk research."
+     }
+    },
+    "24": {
+     "ev": "which dramatically altered the vegetation",
+     "r": "The temperature rise “dramatically altered the vegetation”, so it changed the type of vegetation available.",
+     "w": {
+      "*": "The passage says the temperature rise altered the vegetation."
+     }
+    },
+    "25": {
+     "ev": "telltale evidence of human hunting",
+     "r": "To Fisher, the tusks often revealed “telltale evidence of human hunting”.",
+     "w": {
+      "*": "The tusks showed evidence of human hunting."
+     }
+    },
+    "26": {
+     "ev": "another population migrating to Siberia from North America would take their place",
+     "r": "Another population migrating to Siberia from North America took their place.",
+     "w": {
+      "Siberia": "Siberia is where the new group went; it came from North America.",
+      "*": "The new population came from North America."
+     }
+    },
+    "27": {
+     "ev": "identifiable by trained people who can recognize its existence before a person has achieved exceptional levels of performance",
+     "r": "Talent is something experts can recognise early, so “we study the development of skills in children”: a talented musician performs well in early childhood.",
+     "w": {
+      "A": "Nothing is said about musicians being aware that they are different.",
+      "B": "Different brain structure is asked as a question, not suggested as the definition of talent.",
+      "D": "The passage does not say talented people have more varied skills."
+     }
+    },
+    "28": {
+     "ev": "it’s not clear if it starts out larger in people who eventually acquire AP, or if the acquisition of AP makes the planum increase in size",
+     "r": "It is not clear whether a larger planum leads to absolute pitch or absolute pitch makes it grow: cause or effect.",
+     "w": {
+      "A": "The part of the brain is known: the planum temporale.",
+      "B": "Only one skill (absolute pitch) is discussed; there is no comparison of skills.",
+      "D": "Whether the skill is easier for some people is not the unclear point."
+     }
+    },
+    "29": {
+     "ev": "increases in size as a result of practice",
+     "r": "Violin studies show the brain region controlling the left hand grows “as a result of practice”.",
+     "w": {
+      "B": "The left hand is mentioned, but nothing is said about left-handed violinists.",
+      "C": "Hand size is not discussed; the brain region is.",
+      "D": "The passage says we do not yet know if violinists are born with this tendency."
+     }
+    },
+    "30": {
+     "ev": "practice does not merely correlate with achievement, but causes it",
+     "r": "The best performers practised most, whichever “talent” group they were in, so talent may matter little.",
+     "w": {
+      "B": "Nothing suggests practice prevents talent from developing.",
+      "C": "The study used teachers’ views of talent but does not say teachers fail to recognise it.",
+      "D": "Quality of instruction is not compared in these findings."
+     }
+    },
+    "31": {
+     "ev": "approaches the topic of musical expertise as a general problem in cognitive psychology",
+     "r": "The passage describes Ericsson’s approach but never says whether it influenced other researchers.",
+     "w": {
+      "YES": "The writer does not mention any influence on other researchers.",
+      "NO": "The writer does not deny any influence either; it is simply not discussed."
+     }
+    },
+    "32": {
+     "ev": "this number comes up again and again",
+     "r": "In every field studied, the same figure (ten thousand hours of practice) “comes up again and again”.",
+     "w": {
+      "NO": "The writer clearly says different fields share one thing: ten thousand hours of practice.",
+      "NOT GIVEN": "The writer does make this claim: the same number appears in study after study."
+     }
+    },
+    "33": {
+     "ev": "roughly 20 hours a week for ten years",
+     "r": "20 hours a week is given only as an example; the writer never says practice must happen every day.",
+     "w": {
+      "YES": "Daily practice is never said to be necessary.",
+      "NO": "The writer does not say daily practice is unnecessary either; it is not discussed."
+     }
+    },
+    "34": {
+     "ev": "why some people do not seem to get anywhere when they practice",
+     "r": "The writer admits some people “do not seem to get anywhere when they practice”, so practice alone is not enough for everyone.",
+     "w": {
+      "YES": "The writer says some people do not improve even when they practise.",
+      "NOT GIVEN": "The writer does address this: some people get nowhere with practice."
+     }
+    },
+    "35": {
+     "ev": "no-one has yet found a case in which true world-class expertise was accomplished in less time",
+     "r": "No case has been found of world-class expertise in less than ten thousand hours.",
+     "w": {
+      "YES": "The writer says no such case has ever been found.",
+      "NOT GIVEN": "The writer does comment: no-one has found such a case."
+     }
+    },
+    "36": {
+     "ev": "The ten-thousand-hour theory is consistent with what we know about how the brain learns",
+     "r": "The theory “is consistent with what we know about how the brain learns”: more practice creates stronger memory traces.",
+     "w": {
+      "NO": "The writer says brain research agrees with the importance of practice.",
+      "NOT GIVEN": "The writer clearly links learning research to practice."
+     }
+    },
+    "37": {
+     "ev": "Mozart had an expert teacher in his father",
+     "r": "Mozart had “an expert teacher in his father”, so he received a lot of tuition (E).",
+     "w": {
+      "F": "The passage stresses teaching, not encouragement: his father was an expert teacher.",
+      "I": "Practice is discussed separately; what came from his father was teaching (tuition).",
+      "*": "His father was his expert teacher, so the word is tuition (E)."
+     }
+    },
+    "38": {
+     "ev": "Mozart did not write it until he was eight",
+     "r": "Mozart wrote his first symphony at eight, not four (D).",
+     "w": {
+      "H": "Four is the factual error the writer corrects: he was actually eight.",
+      "J": "Two is the age he may have started practising, not when he wrote the symphony.",
+      "*": "He wrote the symphony when he was eight (D)."
+     }
+    },
+    "39": {
+     "ev": "this early work received little acclaim and was not performed very often",
+     "r": "The symphony “received little acclaim and was not performed very often”: it was not popular (A).",
+     "w": {
+      "C": "Nothing suggests the symphony was unfinished.",
+      "B": "Its artistic quality is not judged; its lack of popularity is.",
+      "*": "It received little acclaim, so it was not popular (A)."
+     }
+    },
+    "40": {
+     "ev": "inborn traits may not be the only cause",
+     "r": "“Inborn traits may not be the only cause”: expertise is not solely the result of inherited characteristics (G).",
+     "w": {
+      "B": "The contrast is between practice and inborn (inherited) traits, not artistic ones.",
+      "I": "The point is that expertise is not solely inborn; practice is the alternative explanation.",
+      "*": "Inborn traits are inherited characteristics (G)."
+     }
+    }
+   }
   }
 ];

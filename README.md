@@ -31,3 +31,4 @@ Both sets have flashcards, a meaning quiz, fill in the blank, synonyms and anton
 Computer-delivered IELTS practice tests, at `#s-cdi`. Test content lives in `cdi-tests.js` (questions, answer key, audioscript) and the audio in `cdi/`. The test screen plays each part's recording once, moves to the next part automatically, then gives a 2-minute final check and submits. Answers are marked instantly, converted to a band with the instructor's chart (`CDI_BANDS` in `index.html`), and the analysis shows where each answer is spoken in the audioscript.
 
 - Listening Test 1 and Listening Test 2.
+- Reading Test 1 (Academic): 60-minute timer with a 5-minute reminder and automatic submission. Wrong answers get a short explanation (`explain` in `cdi-tests.js`) and the evidence is highlighted in the passage.
