@@ -2628,7 +2628,9 @@
       } else {
         for (let q = g.from; q <= g.to; q++) {
           const given = ans[q] || '', k = t.key[q];
-          const ok = k != null && cdiVariants(k).includes(cdiNorm(given));
+          const g = cdiNorm(given), vs = k != null ? cdiVariants(k) : [], bare = s => s.replace(/[\s,]/g, '');
+          // numbers count with or without spaces (e.g. a phone number)
+          const ok = vs.includes(g) || (/\d/.test(g) && vs.some(v => bare(v) === bare(g)));
           res[q] = { ok, given, correct: String(k == null ? '' : k).split('/')[0].replace(/\([^)]*\)\s*/g, '').trim() };
         }
       }
@@ -2662,7 +2664,7 @@
   function renderCdi(main) {
     if (!window.CDI_TESTS) {
       main.innerHTML = `<div class="p-card" style="text-align:center;padding:36px"><p class="p-sub" style="margin:0">Loading CDI Materials…</p></div>`;
-      const sc = document.createElement('script'); sc.src = 'cdi-tests.js?v=2';
+      const sc = document.createElement('script'); sc.src = 'cdi-tests.js?v=3';
       sc.onload = () => { if (location.hash === '#s-cdi') renderCdi(main); };
       sc.onerror = () => { main.innerHTML = `<div class="p-card" style="text-align:center;padding:36px"><p class="p-sub">CDI Materials could not be loaded. Check your connection and reload the page.</p></div>`; };
       document.head.appendChild(sc); return;
