@@ -368,7 +368,62 @@
   .cx-time b { font: 700 22px var(--mono); font-variant-numeric: tabular-nums; }
   .cx-end { border: 1px solid #bbb; background: #fff; border-radius: 8px; padding: 8px 14px; font: 600 14px var(--body); cursor: pointer; color: #111; }
   .cx-end:hover { border-color: #111; }
-  .cx-body { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(0, 1fr); min-height: 0; }
+  .cx-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; min-height: 0; }
+  .cx-main { padding: 22px 30px 70px; overflow-y: auto; font-size: 15.5px; line-height: 1.5; border-right: 1px solid #e5e5e5; }
+  .cx-ptitle { font-size: 26px; font-weight: 800; letter-spacing: 0; margin-bottom: 14px; color: #111; }
+  .cx-side { padding: 20px 18px; overflow-y: auto; background: #fafafa; display: grid; gap: 16px; align-content: start; }
+  .cx-pinfo { display: grid; gap: 2px; }
+  .cx-pinfo b { font-size: 22px; color: #111; }
+  .cx-pinfo small { color: #555; font-size: 13.5px; }
+  .cx-playing { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; background: #fff; border: 1px solid #e3e3e3; font-size: 14px; color: #333; }
+  .cx-wave { display: inline-flex; align-items: flex-end; gap: 3px; height: 16px; }
+  .cx-wave span { width: 3px; background: var(--deep); border-radius: 2px; animation: cxwave 1s ease-in-out infinite; }
+  .cx-wave span:nth-child(2) { animation-delay: .2s; } .cx-wave span:nth-child(3) { animation-delay: .4s; }
+  @keyframes cxwave { 0%, 100% { height: 4px; } 50% { height: 16px; } }
+  .cx-notesbox h3 { font-size: 15px; font-weight: 700; color: #111; }
+  .cx-hint { font-size: 12.5px; color: #666; margin: 4px 0 8px; }
+  #cxNotes { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  #cxNotes button { width: 100%; text-align: left; display: grid; gap: 3px; padding: 9px 10px; border: 1px solid #e3e3e3; border-left: 3px solid #e5b700; border-radius: 8px; background: #fff; cursor: pointer; font: 14px var(--body); color: #111; }
+  #cxNotes small { color: #666; font-size: 12px; }
+  mark.hl { color: inherit; border-radius: 3px; padding: 0 1px; cursor: pointer; }
+  .hl-yellow { background: #fde68a; } .hl-green { background: #bbf7d0; } .hl-blue { background: #bfdbfe; } .hl-pink { background: #fbcfe8; }
+  mark.hl.has-note { border-bottom: 2px solid #b45309; }
+  mark.hl.has-note::after { content: "✎"; font-size: 10px; vertical-align: super; margin-left: 1px; color: #b45309; }
+  .cx-tools { position: fixed; z-index: 500; display: flex; align-items: center; gap: 6px; padding: 6px; background: #222; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .cx-tools[hidden] { display: none; }
+  .cx-sw { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; cursor: pointer; padding: 0; }
+  .cx-tb { border: 0; background: #444; color: #fff; border-radius: 7px; padding: 6px 10px; font: 600 13px var(--body); cursor: pointer; }
+  .cx-tb:hover { background: #555; }
+  .cx-tbok { background: var(--deep); }
+  .cx-noteed { display: grid; gap: 6px; width: min(300px, 80vw); color: #fff; }
+  .cx-noteed small { color: #ccc; font-size: 12px; }
+  .cx-noteed textarea { width: 100%; border-radius: 8px; border: 0; padding: 8px; font: 14px var(--body); resize: vertical; }
+  .cx-noterow { display: flex; gap: 6px; justify-content: flex-end; }
+  .cx-form { width: 100%; border-collapse: collapse; }
+  .cx-form td { padding: 7px 8px; border-top: 1px solid #ddd; vertical-align: top; }
+  .cx-form td:first-child { width: 38%; }
+  .cx-hero { text-align: center; padding: 28px 20px 24px; border-radius: 22px; background: radial-gradient(circle at 50% 0%, #9a2a39, var(--deep) 70%); color: #fbf5ea; display: grid; gap: 8px; justify-items: center; overflow: hidden; }
+  .cx-hero .note { color: var(--on-d-2); }
+  .cx-cheer { font: 700 clamp(22px, 4vw, 30px) var(--display); letter-spacing: .02em; }
+  .cx-band { display: grid; justify-items: center; line-height: 1; }
+  .cx-band small { font: 600 13px var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--on-d-2); margin-bottom: 6px; }
+  .cx-band b { font: 800 clamp(96px, 18vw, 150px)/0.95 var(--display); letter-spacing: -.02em; text-shadow: 0 6px 30px rgba(0,0,0,.25); }
+  .cx-raw { font-size: 17px; color: var(--on-d-2); }
+  .cx-raw b { color: #fbf5ea; font-size: 20px; }
+  .cx-parts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; width: min(640px, 100%); margin-top: 10px; }
+  .cx-parts div { position: relative; background: rgba(0,0,0,.18); border: 1px solid rgba(243,230,208,.25); border-radius: 14px; padding: 12px 10px 16px; display: grid; gap: 2px; overflow: hidden; }
+  .cx-parts span { font: 600 12px var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--on-d-2); }
+  .cx-parts b { font: 800 30px var(--display); }
+  .cx-parts b small { font-size: 15px; opacity: .7; }
+  .cx-parts i { position: absolute; left: 0; bottom: 0; height: 4px; width: var(--w); background: #f2b544; }
+  .cx-hero.pop .cx-band b { animation: cxpop .9s cubic-bezier(.2,1.5,.4,1) both; }
+  .cx-hero.pop .cx-cheer { animation: cxup .7s .2s both; }
+  .cx-hero.pop .cx-parts div { animation: cxup .6s .5s both; }
+  .cx-hero.pop .cx-parts div:nth-child(2) { animation-delay: .6s; } .cx-hero.pop .cx-parts div:nth-child(3) { animation-delay: .7s; } .cx-hero.pop .cx-parts div:nth-child(4) { animation-delay: .8s; }
+  @keyframes cxup { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  @keyframes cxpop { 0% { transform: scale(.3); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+  .cx-confetti { position: fixed; inset: 0; pointer-events: none; z-index: 600; }
+  @media (max-width: 600px) { .cx-parts { grid-template-columns: repeat(2, 1fr); } }
   .cx-left { padding: 22px 24px; border-right: 1px solid #e5e5e5; overflow-y: auto; }
   .cx-left h2 { font-size: 26px; font-weight: 800; letter-spacing: 0; margin-bottom: 14px; color: #111; }
   .cx-audio { display: flex; align-items: center; gap: 12px; background: #f1f3f4; border-radius: 999px; padding: 12px 18px; font-size: 14px; }
@@ -453,7 +508,14 @@
   .cx-ans.flash { outline: 3px solid var(--deep); }
   .cx-kv { background: var(--marker); padding: 0 2px; border-radius: 3px; }
   @media (max-width: 860px) {
-    .cx-body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    .cx-body { grid-template-columns: 1fr; grid-template-rows: 1fr auto; }
+    .cx-main { border-right: 0; padding: 14px 16px 40px; }
+    .cx-side { border-top: 1px solid #e5e5e5; padding: 10px 14px; max-height: 32vh; }
+    .cx-side .cx-notesbox .cx-hint { display: none; }
+    .cx-side { gap: 8px; max-height: 26vh; } .cx-pinfo { display: none; } .cx-playing { padding: 8px 12px; } .cx-notesbox h3 { font-size: 13.5px; }
+    .cx-top > div:first-child span { display: none; } .cx-top > div:first-child b { font-size: 15px; } .cx-end { padding: 7px 10px; font-size: 13px; }
+    .cx-ptitle { font-size: 20px; }
+    .cx-volin input { width: 54px; }
     .cx-left { border-right: 0; border-bottom: 1px solid #e5e5e5; padding: 12px 16px; overflow: visible; }
     .cx-left h2 { font-size: 20px; margin-bottom: 8px; }
     .cx-now { margin-top: 8px; font-size: 13px; }
@@ -2575,26 +2637,24 @@
     return { res, raw, band: cdiBand(t.skill, raw) };
   }
 
-  // ---- question rendering (shared by the test screen and the review) ----
+  // ---- question rendering ----
   const gapRe = /\[\[(\d+)\]\]/g;
-  function cdiGap(q, X) {
-    const v = X ? (X.ans[q] || '') : '';
-    return `<span class="cx-gap"><span class="cx-qn">${q}</span><input type="text" data-q="${q}" value="${esc(v)}" aria-label="Question ${q}" autocomplete="off" autocapitalize="off" spellcheck="false" /></span>`;
-  }
-  const withGaps = (s, X) => String(s).replace(gapRe, (m, q) => cdiGap(Number(q), X));
-  function cdiGroupHTML(g, X) {
+  const cdiGap = q => `<span class="cx-gap"><span class="cx-qn">${q}</span><input type="text" data-q="${q}" aria-label="Question ${q}" autocomplete="off" autocapitalize="off" spellcheck="false" /></span>`;
+  const withGaps = s => String(s).replace(gapRe, (m, q) => cdiGap(Number(q)));
+  function cdiGroupHTML(g) {
     const head = `<div class="cx-gh"><h3>Questions ${g.from}${g.to > g.from ? '–' + g.to : ''}</h3>${g.lead ? `<p>${g.lead}</p>` : ''}${g.rule ? `<p>${g.rule}</p>` : ''}</div>`;
-    if (g.type === 'table') return `${head}<div class="cx-box"><h4>${esc(g.title || '')}</h4><div class="cx-tablewrap"><table class="cx-table"><tr>${g.head.map(c => `<th>${c}</th>`).join('')}</tr>${g.rows.map(r => `<tr>${r.map(c => `<td>${withGaps(c, X)}</td>`).join('')}</tr>`).join('')}</table></div></div>`;
+    if (g.type === 'table') return `${head}<div class="cx-box"><h4>${esc(g.title || '')}</h4><div class="cx-tablewrap"><table class="cx-table"><tr>${g.head.map(c => `<th>${c}</th>`).join('')}</tr>${g.rows.map(r => `<tr>${r.map(c => `<td>${withGaps(c)}</td>`).join('')}</tr>`).join('')}</table></div></div>`;
+    if (g.type === 'form') return `${head}<div class="cx-box"><h4>${esc(g.title || '')}</h4><table class="cx-form">${g.rows.map(r => `<tr><td>${r[0]}</td><td>${withGaps(r[1])}</td></tr>`).join('')}</table></div>`;
     if (g.type === 'notes') return `${head}<div class="cx-box">${g.title ? `<h4>${esc(g.title)}</h4>` : ''}<div class="cx-notes">${g.lines.map(l => {
-      if (typeof l === 'string') return `<p>${withGaps(l, X)}</p>`;
+      if (typeof l === 'string') return `<p>${withGaps(l)}</p>`;
       if (l.h) return `<p class="cx-nh">${esc(l.h)}</p>`;
       if (l.sub) return `<p class="cx-ns">${esc(l.sub)}</p>`;
-      if (l.grid) return `<table class="cx-grid">${l.grid.map(r => `<tr>${r.map(c => `<td>${withGaps(c, X)}</td>`).join('')}</tr>`).join('')}</table>`;
-      return `<p class="cx-li" style="--ind:${l.indent || 0}">${withGaps(l.t, X)}</p>`;
+      if (l.grid) return `<table class="cx-grid">${l.grid.map(r => `<tr>${r.map(c => `<td>${withGaps(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+      return `<p class="cx-li" style="--ind:${l.indent || 0}">${withGaps(l.t)}</p>`;
     }).join('')}</div></div>`;
-    if (g.type === 'mcq') return `${head}${g.title ? `<h4 class="cx-title">${esc(g.title)}</h4>` : ''}${g.qs.map(x => `<div class="cx-mcq" id="cxq${x.q}"><p><b>${x.q}</b> ${esc(x.t)}</p>${x.o.map((o, i) => { const L = 'ABCDEFG'[i]; return `<label class="cx-opt"><input type="radio" name="cx${x.q}" data-q="${x.q}" value="${L}" ${X && X.ans[x.q] === L ? 'checked' : ''} /><span><b>${L}</b> ${esc(o)}</span></label>`; }).join('')}</div>`).join('')}`;
-    if (g.type === 'multi') { const sel = X ? (X.ans['m' + g.from] || []) : []; return `${head}<div class="cx-mcq" id="cxq${g.from}"><p><b>${g.from}–${g.to}</b> ${g.t}</p>${Object.entries(g.o).map(([L, o]) => `<label class="cx-opt"><input type="checkbox" data-m="${g.from}" data-pick="${g.pick}" value="${L}" ${sel.includes(L) ? 'checked' : ''} /><span><b>${L}</b> ${esc(o)}</span></label>`).join('')}</div>`; }
-    if (g.type === 'match') return `${head}<div class="cx-box cx-mbox">${Object.entries(g.o).map(([L, o]) => `<p><b>${L}</b> ${esc(o)}</p>`).join('')}</div>${g.title ? `<h4 class="cx-title" style="text-align:left">${esc(g.title)}</h4>` : ''}${g.items.map(it => `<div class="cx-mrow" id="cxq${it.q}"><b>${it.q}</b><span>${esc(it.t)}</span><select data-q="${it.q}" aria-label="Question ${it.q}"><option value="">${it.q}</option>${Object.keys(g.o).map(L => `<option ${X && X.ans[it.q] === L ? 'selected' : ''}>${L}</option>`).join('')}</select></div>`).join('')}`;
+    if (g.type === 'mcq') return `${head}${g.title ? `<h4 class="cx-title">${esc(g.title)}</h4>` : ''}${g.qs.map(x => `<div class="cx-mcq" id="cxq${x.q}"><p><b>${x.q}</b> ${esc(x.t)}</p>${x.o.map((o, i) => { const L = 'ABCDEFG'[i]; return `<label class="cx-opt"><input type="radio" name="cx${x.q}" data-q="${x.q}" value="${L}" /><span><b>${L}</b> ${esc(o)}</span></label>`; }).join('')}</div>`).join('')}`;
+    if (g.type === 'multi') return `${head}<div class="cx-mcq" id="cxq${g.from}"><p><b>${g.from}–${g.to}</b> ${g.t}</p>${Object.entries(g.o).map(([L, o]) => `<label class="cx-opt"><input type="checkbox" data-m="${g.from}" data-pick="${g.pick}" value="${L}" /><span><b>${L}</b> ${esc(o)}</span></label>`).join('')}</div>`;
+    if (g.type === 'match') return `${head}<div class="cx-box cx-mbox">${g.boxTitle ? `<h4>${esc(g.boxTitle)}</h4>` : ''}${Object.entries(g.o).map(([L, o]) => `<p><b>${L}</b> ${esc(o)}</p>`).join('')}</div>${g.title ? `<h4 class="cx-title" style="text-align:left">${esc(g.title)}</h4>` : ''}${g.items.map(it => `<div class="cx-mrow" id="cxq${it.q}"><b>${it.q}</b><span>${esc(it.t)}</span><select data-q="${it.q}" aria-label="Question ${it.q}"><option value="">${it.q}</option>${Object.keys(g.o).map(L => `<option>${L}</option>`).join('')}</select></div>`).join('')}`;
     return '';
   }
 
@@ -2602,7 +2662,7 @@
   function renderCdi(main) {
     if (!window.CDI_TESTS) {
       main.innerHTML = `<div class="p-card" style="text-align:center;padding:36px"><p class="p-sub" style="margin:0">Loading CDI Materials…</p></div>`;
-      const sc = document.createElement('script'); sc.src = 'cdi-tests.js?v=1';
+      const sc = document.createElement('script'); sc.src = 'cdi-tests.js?v=2';
       sc.onload = () => { if (location.hash === '#s-cdi') renderCdi(main); };
       sc.onerror = () => { main.innerHTML = `<div class="p-card" style="text-align:center;padding:36px"><p class="p-sub">CDI Materials could not be loaded. Check your connection and reload the page.</p></div>`; };
       document.head.appendChild(sc); return;
@@ -2615,11 +2675,11 @@
       const mins = Math.round((t.parts.reduce((s, p) => s + p.dur, 0) + (t.finalCheck || 0)) / 60);
       return `<article class="p-card cdi-card">
         <div style="display:flex;justify-content:space-between;gap:12px;align-items:start;flex-wrap:wrap">
-          <div><span class="note">${t.skill === 'listening' ? 'Listening' : 'Reading'} · ${t.parts.length} parts</span><h3 style="margin-top:6px;font-size:22px">${esc(t.title)}</h3><p class="p-sub" style="margin:4px 0 0;font-size:13.5px">${n} questions · about ${mins} minutes${t.credit ? ' · ' + esc(t.credit) : ''}</p></div>
+          <div><span class="note">${t.skill === 'listening' ? 'Listening' : 'Reading'} · ${t.parts.length} parts</span><h3 style="margin-top:6px;font-size:22px">${esc(t.title)}</h3><p class="p-sub" style="margin:4px 0 0;font-size:13.5px">${n} questions · about ${mins} minutes</p></div>
           ${best != null ? `<span class="tag ok">Best band ${fmtBand(best)}</span>` : ''}
         </div>
         <div class="p-btnrow" style="margin-top:14px">
-          ${cdiReady(t) ? `<button class="btn btn-deep btn-sm" type="button" data-cdistart="${t.id}">${tries.length ? 'Take again' : 'Start test'} ${icon('i-arrow')}</button>` : `<span class="tag wait">Answer key coming soon</span>`}
+          ${cdiReady(t) ? `<button class="btn btn-deep btn-sm" type="button" data-cdistart="${t.id}">${tries.length ? 'Take again' : 'Start test'} ${icon('i-arrow')}</button>` : `<span class="tag wait">Coming soon</span>`}
           ${tries.length ? `<button class="btn btn-outline btn-sm" type="button" data-cdilast="${t.id}">Review last attempt (band ${fmtBand(tries[tries.length - 1].band)})</button>` : ''}
         </div>
       </article>`;
@@ -2643,7 +2703,7 @@
     el.hidden = false; document.body.style.overflow = 'hidden';
     return el;
   }
-  function cdiClose() { const el = q$('cx'); if (el) { el.hidden = true; el.innerHTML = ''; } document.body.style.overflow = ''; window.removeEventListener('beforeunload', cdiLeaveGuard); }
+  function cdiClose() { const el = q$('cx'); if (el) { el.hidden = true; el.innerHTML = ''; } document.body.style.overflow = ''; window.removeEventListener('beforeunload', cdiLeaveGuard); cdiHideTools(); }
   const cdiLeaveGuard = e => { e.preventDefault(); e.returnValue = ''; };
 
   function cdiIntro(t, main) {
@@ -2654,10 +2714,11 @@
           <span class="note">IELTS ${t.skill === 'listening' ? 'Listening' : 'Reading'} · Computer-delivered practice</span>
           <h2>${esc(t.title)}</h2>
           <ul>
-            <li>There are <b>4 parts</b> and <b>40 questions</b>. The recording plays <b>once only</b>, as in the real test.</li>
+            <li>There are <b>4 parts</b> and <b>40 questions</b>. The recording starts as soon as you press Start and plays <b>once only</b>, as in the real test.</li>
             <li>Before each part you will have time to read the questions, and after each part time to check your answers.</li>
             <li>After Part 4 you have 30 seconds to check Part 4, then <b>2 minutes</b> to check all your answers. The test then ends and is marked automatically.</li>
             <li>Use the part buttons at the bottom to move between parts. Your answers are kept.</li>
+            <li><b>Highlight and take notes:</b> select any words, then choose a colour or add a note. Your notes appear in the panel on the right.</li>
             <li>Please use headphones and keep this tab open until the end.</li>
           </ul>
           <label class="cx-vol">Volume <input type="range" id="cxVol0" min="0" max="1" step="0.05" value="0.9" /></label>
@@ -2674,26 +2735,25 @@
   function cdiStart(t, main, vol) {
     const audio = new Audio();
     audio.preload = 'auto'; audio.volume = vol;
-    CX = { t, main, audio, part: 0, view: 0, ans: {}, phase: 'audio', left: 0, timer: null, startedAt: Date.now() };
+    CX = { t, main, audio, part: 0, view: 0, ans: {}, notes: {}, hlSeq: 0, phase: 'audio', timer: null, startedAt: Date.now() };
     window.addEventListener('beforeunload', cdiLeaveGuard);
     audio.addEventListener('ended', cdiNextPart);
-    audio.addEventListener('timeupdate', cdiTick);
-    audio.addEventListener('error', () => { if (CX && CX.phase === 'audio') { CX.audioErr = true; cdiRender(); } });
-    cdiRender();
+    audio.addEventListener('error', () => { if (CX && CX.phase === 'audio') { CX.audioErr = true; cdiStatus(); } });
+    cdiBuild();
     cdiPlayPart(0);
     CX.timer = setInterval(cdiTick, 500);
   }
   function cdiPlayPart(i) {
-    CX.part = i; CX.view = i; CX.audioErr = false;
+    CX.part = i; CX.audioErr = false;
     CX.audio.src = CX.t.parts[i].audio;
-    const p = CX.audio.play(); if (p && p.catch) p.catch(() => { CX.audioErr = true; cdiRender(); });
-    cdiRender();
+    const p = CX.audio.play(); if (p && p.catch) p.catch(() => { CX.audioErr = true; cdiStatus(); });
+    cdiShow(i);
   }
   function cdiNextPart() {
     if (!CX) return;
     if (CX.part < CX.t.parts.length - 1) return cdiPlayPart(CX.part + 1);
-    CX.phase = 'final'; CX.left = CX.t.finalCheck || 120; CX.finalEnd = Date.now() + CX.left * 1000;
-    cdiRender();
+    CX.phase = 'final'; CX.finalEnd = Date.now() + (CX.t.finalCheck || 120) * 1000;
+    cdiStatus();
   }
   function cdiRemaining() {
     const t = CX.t;
@@ -2705,32 +2765,30 @@
     if (!CX) return;
     const left = cdiRemaining();
     const tm = q$('cxTime'); if (tm) tm.textContent = mmss(left);
-    const bar = q$('cxBar'); if (bar && CX.phase === 'audio') bar.style.width = (100 * (CX.audio.currentTime || 0) / (CX.audio.duration || CX.t.parts[CX.part].dur)) + '%';
-    const at = q$('cxAt'); if (at && CX.phase === 'audio') at.textContent = `${mmss(Math.floor(CX.audio.currentTime || 0))} / ${mmss(Math.round(CX.audio.duration || CX.t.parts[CX.part].dur))}`;
     if (CX.phase === 'final') { const f = q$('cxFinal'); if (f) f.textContent = mmss(left); if (left <= 0) cdiSubmit(); }
   }
   const cdiAnswered = (t, ans) => { let n = 0; cdiGroups(t).forEach(g => { if (g.type === 'multi') n += Math.min((ans['m' + g.from] || []).length, g.to - g.from + 1); else for (let q = g.from; q <= g.to; q++) if (String(ans[q] || '').trim()) n++; }); return n; };
   function cdiPartDone(p) { let n = 0; cdiGroups(CX.t).filter(g => g.part === p.n).forEach(g => { if (g.type === 'multi') n += Math.min((CX.ans['m' + g.from] || []).length, g.to - g.from + 1); else for (let q = g.from; q <= g.to; q++) if (String(CX.ans[q] || '').trim()) n++; }); return n; }
 
-  function cdiRender() {
-    if (!CX) return;
-    const el = q$('cx'), t = CX.t, vp = t.parts[CX.view], playing = t.parts[CX.part];
-    const scroll = q$('cxQ') ? q$('cxQ').scrollTop : 0, sameView = CX.lastView === CX.view;
-    const status = CX.phase === 'final'
-      ? `<div class="cx-final"><b>Final check</b><span>Check all your answers. The test ends in <b id="cxFinal">${mmss(cdiRemaining())}</b>.</span></div>`
-      : `<div class="cx-audio"><span class="cx-play" aria-hidden="true">${CX.audioErr ? '!' : '▶'}</span><span id="cxAt">0:00 / ${mmss(playing.dur)}</span><span class="cx-track"><i id="cxBar"></i></span><label class="cx-volin" title="Volume">🔊<input type="range" id="cxVol" min="0" max="1" step="0.05" value="${CX.audio.volume}" aria-label="Volume" /></label></div>
-         ${CX.audioErr ? `<div class="cx-warn">The recording did not start. <button type="button" class="btn btn-deep btn-sm" id="cxRetry">Play</button></div>` : ''}
-         <p class="cx-now">Now playing: <b>Part ${playing.n}</b> (questions ${playing.range[0]}–${playing.range[1]})${CX.view !== CX.part ? ` · <button type="button" class="linkish" id="cxBack">Go to Part ${playing.n}</button>` : ''}</p>`;
+  // Build the whole test once, so answers, highlights and notes stay when moving between parts
+  function cdiBuild() {
+    const el = q$('cx'), t = CX.t;
     el.innerHTML = `
-      <header class="cx-top"><div><b>IELTS Listening</b><span>${esc(t.title)} · ${esc((S && S.name) || 'Candidate')}</span></div><div class="cx-time"><span>Time left</span><b id="cxTime">${mmss(cdiRemaining())}</b></div><button type="button" class="cx-end" id="cxEnd">Finish test</button></header>
+      <header class="cx-top">
+        <div><b>IELTS ${t.skill === 'listening' ? 'Listening' : 'Reading'}</b><span>${esc(t.title)} · ${esc((S && S.name) || 'Candidate')}</span></div>
+        <label class="cx-volin" title="Volume"><span aria-hidden="true">🔊</span><input type="range" id="cxVol" min="0" max="1" step="0.05" value="${CX.audio.volume}" aria-label="Volume" /></label>
+        <div class="cx-time"><span>Time left</span><b id="cxTime">${mmss(cdiRemaining())}</b></div>
+        <button type="button" class="cx-end" id="cxEnd">Finish test</button>
+      </header>
       <div class="cx-body">
-        <section class="cx-left"><h2>PART ${vp.n}</h2>${status}</section>
-        <section class="cx-right" id="cxQ">${vp.groups.map(g => `<div class="cx-group">${cdiGroupHTML(Object.assign({ part: vp.n }, g), CX)}</div>`).join('')}</section>
+        <section class="cx-main" id="cxQ">${t.parts.map((p, i) => `<div class="cx-part" data-part="${i}" ${i ? 'hidden' : ''}><h2 class="cx-ptitle">Part ${p.n}</h2>${p.groups.map(g => `<div class="cx-group">${cdiGroupHTML(Object.assign({ part: p.n }, g))}</div>`).join('')}</div>`).join('')}</section>
+        <aside class="cx-side">
+          <div id="cxStatus"></div>
+          <div class="cx-notesbox"><h3>My notes</h3><p class="cx-hint">Select words in the questions to highlight them or add a note.</p><ul id="cxNotes"></ul></div>
+        </aside>
       </div>
-      <nav class="cx-nav" aria-label="Parts">${t.parts.map((p, i) => `<button type="button" data-view="${i}" class="${i === CX.view ? 'on' : ''}"><b>Part ${p.n}</b><small>${cdiPartDone(p)} of ${p.range[1] - p.range[0] + 1}</small>${i === CX.part && CX.phase === 'audio' ? '<i class="cx-dot" title="Playing"></i>' : ''}</button>`).join('')}</nav>`;
-    CX.lastView = CX.view;
-    if (sameView && q$('cxQ')) q$('cxQ').scrollTop = scroll;
-    // inputs
+      <nav class="cx-nav" aria-label="Parts">${t.parts.map((p, i) => `<button type="button" data-view="${i}"><b>Part ${p.n}</b><small>0 of ${p.range[1] - p.range[0] + 1}</small><i class="cx-dot" hidden title="Playing"></i></button>`).join('')}</nav>`;
+    // answers
     el.querySelectorAll('input[type=text][data-q]').forEach(i => i.addEventListener('input', () => { CX.ans[i.dataset.q] = i.value; cdiNavCounts(); }));
     el.querySelectorAll('input[type=radio][data-q]').forEach(i => i.addEventListener('change', () => { CX.ans[i.dataset.q] = i.value; cdiNavCounts(); }));
     el.querySelectorAll('select[data-q]').forEach(i => i.addEventListener('change', () => { CX.ans[i.dataset.q] = i.value; cdiNavCounts(); }));
@@ -2740,22 +2798,149 @@
       if (i.checked) { if (cur.length >= pick) { i.checked = false; return; } cur = cur.concat(i.value); } else cur = cur.filter(x => x !== i.value);
       CX.ans[k] = cur; cdiNavCounts();
     }));
-    el.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => { CX.view = Number(b.dataset.view); cdiRender(); q$('cxQ').scrollTop = 0; }));
-    if (q$('cxBack')) q$('cxBack').addEventListener('click', () => { CX.view = CX.part; cdiRender(); q$('cxQ').scrollTop = 0; });
-    if (q$('cxVol')) q$('cxVol').addEventListener('input', e => { CX.audio.volume = Number(e.target.value); });
-    if (q$('cxRetry')) q$('cxRetry').addEventListener('click', () => { CX.audioErr = false; const p = CX.audio.play(); if (p && p.catch) p.catch(() => { CX.audioErr = true; cdiRender(); }); cdiRender(); });
+    el.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => cdiShow(Number(b.dataset.view))));
+    q$('cxVol').addEventListener('input', e => { CX.audio.volume = Number(e.target.value); });
     q$('cxEnd').addEventListener('click', () => {
       const left = 40 - cdiAnswered(t, CX.ans);
       if (confirm(`Finish the test now?${left ? ` You have ${left} unanswered question${left === 1 ? '' : 's'}.` : ''} Your answers will be marked.`)) cdiSubmit();
     });
-    cdiTick();
+    cdiHlInit(q$('cxQ'));
+    cdiNotesList();
+  }
+  function cdiShow(i) {
+    if (!CX) return;
+    CX.view = i;
+    q$('cx').querySelectorAll('.cx-part').forEach(d => { d.hidden = Number(d.dataset.part) !== i; });
+    q$('cxQ').scrollTop = 0;
+    cdiHideTools();
+    cdiNavCounts(); cdiStatus();
+  }
+  function cdiStatus() {
+    if (!CX) return;
+    const t = CX.t, vp = t.parts[CX.view], playing = t.parts[CX.part], box = q$('cxStatus');
+    if (!box) return;
+    box.innerHTML = `
+      <div class="cx-pinfo"><span class="note">Now viewing</span><b>Part ${vp.n}</b><small>Questions ${vp.range[0]}–${vp.range[1]}</small></div>
+      ${CX.phase === 'final'
+        ? `<div class="cx-final"><b>Final check</b><span>The recording has finished. Check all your answers. The test ends in <b id="cxFinal">${mmss(cdiRemaining())}</b>.</span></div>`
+        : `<div class="cx-playing"><i class="cx-wave" aria-hidden="true"><span></span><span></span><span></span></i><span>Part ${playing.n} recording is playing</span></div>
+           ${CX.view !== CX.part ? `<button type="button" class="btn btn-outline btn-sm" id="cxBack" style="width:100%">Go to Part ${playing.n}</button>` : ''}
+           ${CX.audioErr ? `<div class="cx-warn">The recording did not start. <button type="button" class="btn btn-deep btn-sm" id="cxRetry">Play</button></div>` : ''}`}`;
+    if (q$('cxBack')) q$('cxBack').addEventListener('click', () => cdiShow(CX.part));
+    if (q$('cxRetry')) q$('cxRetry').addEventListener('click', () => { CX.audioErr = false; const p = CX.audio.play(); if (p && p.catch) p.catch(() => { CX.audioErr = true; cdiStatus(); }); cdiStatus(); });
+    q$('cx').querySelectorAll('[data-view]').forEach(b => {
+      const i = Number(b.dataset.view);
+      b.classList.toggle('on', i === CX.view);
+      b.querySelector('.cx-dot').hidden = !(i === CX.part && CX.phase === 'audio');
+    });
   }
   function cdiNavCounts() { if (!CX) return; q$('cx').querySelectorAll('[data-view]').forEach(b => { const p = CX.t.parts[Number(b.dataset.view)]; b.querySelector('small').textContent = `${cdiPartDone(p)} of ${p.range[1] - p.range[0] + 1}`; }); }
+
+  // ---- highlighter and notes ----
+  const HL_COLORS = [['yellow', 'Yellow'], ['green', 'Green'], ['blue', 'Blue'], ['pink', 'Pink']];
+  function cdiTools() {
+    let tb = q$('cxTools');
+    if (!tb) { tb = document.createElement('div'); tb.id = 'cxTools'; tb.className = 'cx-tools'; document.body.appendChild(tb); }
+    return tb;
+  }
+  function cdiHideTools() { const tb = q$('cxTools'); if (tb) tb.hidden = true; }
+  function cdiPlaceTools(tb, rect) {
+    tb.hidden = false;
+    const w = tb.offsetWidth, hgt = tb.offsetHeight;
+    let x = rect.left + rect.width / 2 - w / 2, y = rect.top - hgt - 10;
+    if (y < 8) y = rect.bottom + 10;
+    x = Math.max(8, Math.min(x, window.innerWidth - w - 8));
+    tb.style.left = x + 'px'; tb.style.top = y + 'px';
+  }
+  function cdiHlInit(root) {
+    const check = () => setTimeout(() => {
+      const sel = window.getSelection();
+      if (!CX || !sel || sel.isCollapsed || !sel.rangeCount) return;
+      const r = sel.getRangeAt(0);
+      if (!root.contains(r.commonAncestorContainer) || !sel.toString().trim()) return;
+      const tb = cdiTools();
+      tb.innerHTML = `${HL_COLORS.map(([c, n]) => `<button type="button" class="cx-sw hl-${c}" data-c="${c}" aria-label="Highlight ${n}" title="${n}"></button>`).join('')}<button type="button" class="cx-tb" data-note>Note</button>`;
+      const range = r.cloneRange();
+      tb.querySelectorAll('[data-c]').forEach(b => b.addEventListener('mousedown', e => { e.preventDefault(); cdiWrap(range, b.dataset.c); sel.removeAllRanges(); cdiHideTools(); }));
+      tb.querySelector('[data-note]').addEventListener('mousedown', e => { e.preventDefault(); const id = cdiWrap(range, 'yellow'); sel.removeAllRanges(); if (id) cdiNoteEdit(id); });
+      cdiPlaceTools(tb, r.getBoundingClientRect());
+    }, 10);
+    root.addEventListener('mouseup', check);
+    root.addEventListener('touchend', check);
+    root.addEventListener('keyup', e => { if (e.shiftKey) check(); });
+    root.addEventListener('scroll', cdiHideTools);
+    root.addEventListener('mousedown', e => { if (!e.target.closest('.cx-tools')) cdiHideTools(); });
+    root.addEventListener('click', e => {
+      const m = e.target.closest('mark.hl');
+      if (m && window.getSelection().isCollapsed) { e.preventDefault(); cdiMarkMenu(m.dataset.hl); return; }
+      // selecting the text of an answer option should not tick it
+      if (!window.getSelection().isCollapsed && e.target.closest('label')) e.preventDefault();
+    });
+  }
+  // Wrap the selected text in highlight marks (one mark per text node, so it works across lines and tags)
+  function cdiWrap(range, color) {
+    const root = q$('cxQ'), id = 'h' + (++CX.hlSeq), nodes = [];
+    const walker = document.createTreeWalker(range.commonAncestorContainer.nodeType === 3 ? range.commonAncestorContainer.parentNode : range.commonAncestorContainer, NodeFilter.SHOW_TEXT);
+    let n; while ((n = walker.nextNode())) { if (range.intersectsNode(n) && n.nodeValue.trim() && !n.parentNode.closest('input,select,option,textarea,.cx-qn') && root.contains(n)) nodes.push(n); }
+    if (!nodes.length) return null;
+    nodes.forEach(node => {
+      let s = 0, e = node.nodeValue.length;
+      if (node === range.startContainer) s = range.startOffset;
+      if (node === range.endContainer) e = range.endOffset;
+      if (e <= s) return;
+      const existing = node.parentNode.closest('mark.hl');
+      if (existing) { cdiRecolor(existing.dataset.hl, color); return; }
+      const mid = node.splitText(s); mid.splitText(e - s);
+      const m = document.createElement('mark'); m.className = 'hl hl-' + color; m.dataset.hl = id;
+      mid.parentNode.insertBefore(m, mid); m.appendChild(mid);
+    });
+    return root.querySelector(`mark[data-hl="${id}"]`) ? id : (nodes[0].parentNode.closest('mark.hl') || {}).dataset?.hl || null;
+  }
+  const cdiMarks = id => Array.from(q$('cxQ').querySelectorAll(`mark[data-hl="${id}"]`));
+  function cdiRecolor(id, color) { cdiMarks(id).forEach(m => { m.className = 'hl hl-' + color + (CX.notes[id] ? ' has-note' : ''); }); }
+  function cdiUnwrap(id) {
+    cdiMarks(id).forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); p.normalize(); });
+    delete CX.notes[id]; cdiNotesList();
+  }
+  function cdiMarkMenu(id) {
+    const ms = cdiMarks(id); if (!ms.length) return;
+    const tb = cdiTools();
+    tb.innerHTML = `${HL_COLORS.map(([c, n]) => `<button type="button" class="cx-sw hl-${c}" data-c="${c}" aria-label="${n}" title="${n}"></button>`).join('')}<button type="button" class="cx-tb" data-note>${CX.notes[id] ? 'Edit note' : 'Note'}</button><button type="button" class="cx-tb" data-rm>Remove</button>`;
+    tb.querySelectorAll('[data-c]').forEach(b => b.addEventListener('click', () => { cdiRecolor(id, b.dataset.c); cdiHideTools(); }));
+    tb.querySelector('[data-note]').addEventListener('click', () => cdiNoteEdit(id));
+    tb.querySelector('[data-rm]').addEventListener('click', () => { cdiUnwrap(id); cdiHideTools(); });
+    cdiPlaceTools(tb, ms[0].getBoundingClientRect());
+  }
+  function cdiNoteEdit(id) {
+    const ms = cdiMarks(id); if (!ms.length) return;
+    const tb = cdiTools(), cur = CX.notes[id] ? CX.notes[id].text : '';
+    tb.innerHTML = `<div class="cx-noteed"><b>Note</b><small>“${esc(ms.map(m => m.textContent).join(' ').slice(0, 80))}”</small><textarea id="cxNoteTxt" rows="3" placeholder="Write your note…">${esc(cur)}</textarea><div class="cx-noterow">${cur ? '<button type="button" class="cx-tb" data-del>Delete note</button>' : ''}<button type="button" class="cx-tb" data-cancel>Cancel</button><button type="button" class="cx-tb cx-tbok" data-save>Save</button></div></div>`;
+    cdiPlaceTools(tb, ms[0].getBoundingClientRect());
+    const ta = q$('cxNoteTxt'); ta.focus();
+    tb.querySelector('[data-save]').addEventListener('click', () => {
+      const txt = ta.value.trim();
+      if (txt) { CX.notes[id] = { text: txt, part: CX.view, quote: ms.map(m => m.textContent).join(' ') }; ms.forEach(m => m.classList.add('has-note')); }
+      else { delete CX.notes[id]; ms.forEach(m => m.classList.remove('has-note')); }
+      cdiHideTools(); cdiNotesList();
+    });
+    tb.querySelector('[data-cancel]').addEventListener('click', cdiHideTools);
+    if (tb.querySelector('[data-del]')) tb.querySelector('[data-del]').addEventListener('click', () => { delete CX.notes[id]; ms.forEach(m => m.classList.remove('has-note')); cdiHideTools(); cdiNotesList(); });
+  }
+  function cdiNotesList() {
+    const ul = q$('cxNotes'); if (!ul) return;
+    const items = Object.entries(CX.notes);
+    ul.innerHTML = items.length ? items.map(([id, n]) => `<li><button type="button" data-goto="${id}"><small>Part ${CX.t.parts[n.part].n} · “${esc(n.quote.slice(0, 40))}${n.quote.length > 40 ? '…' : ''}”</small><span>${esc(n.text)}</span></button></li>`).join('') : '';
+    ul.querySelectorAll('[data-goto]').forEach(b => b.addEventListener('click', () => {
+      const n = CX.notes[b.dataset.goto]; if (!n) return;
+      if (CX.view !== n.part) cdiShow(n.part);
+      const m = cdiMarks(b.dataset.goto)[0]; if (m) { m.scrollIntoView({ block: 'center', behavior: 'smooth' }); setTimeout(() => cdiNoteEdit(b.dataset.goto), 350); }
+    }));
+  }
 
   function cdiSubmit() {
     if (!CX) return;
     const { t, main, ans } = CX;
-    clearInterval(CX.timer); CX.audio.pause(); CX.audio.src = '';
+    clearInterval(CX.timer); CX.audio.pause(); CX.audio.removeAttribute('src');
     const m = cdiMark(t, ans);
     S.cdi = S.cdi || {}; S.cdi[t.id] = S.cdi[t.id] || [];
     const at = new Date().toISOString();
@@ -2763,7 +2948,7 @@
     if (S.cdi[t.id].length > 10) S.cdi[t.id] = S.cdi[t.id].slice(-10);
     save();
     CX = null; cdiClose();
-    sub.cdiResult = { id: t.id, at };
+    sub.cdiResult = { id: t.id, at, fresh: true };
     if (location.hash !== '#s-cdi') location.hash = '#s-cdi'; else renderCdi(main);
     window.scrollTo(0, 0);
   }
@@ -2776,26 +2961,45 @@
       .replace(/\{\{([^}]+)\}\}/g, '<b class="cx-kv">$1</b>')
       .replace(/\n\n+/g, '</p><p>').replace(/\n/g, '<br>');
   }
+  const cdiCheer = b => b >= 8 ? 'Outstanding!' : b >= 7 ? 'Excellent work!' : b >= 6 ? 'Well done!' : b >= 5 ? 'Good effort!' : 'Keep practising!';
+  function cdiConfetti() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const cv = document.createElement('canvas'); cv.className = 'cx-confetti'; document.body.appendChild(cv);
+    const ctx = cv.getContext('2d'), W = cv.width = window.innerWidth, H = cv.height = window.innerHeight;
+    const cols = ['#7a1f2b', '#e8cfb3', '#f2b544', '#fbf5ea', '#c2410c', '#9e2b3a'];
+    const ps = Array.from({ length: 160 }, (_, i) => ({ x: W / 2 + (Math.random() - .5) * 120, y: H * .32, vx: (Math.random() - .5) * 16, vy: -Math.random() * 15 - 4, s: 5 + Math.random() * 7, r: Math.random() * 6, vr: (Math.random() - .5) * .3, c: cols[i % cols.length] }));
+    const t0 = performance.now();
+    const step = now => {
+      const dt = now - t0; ctx.clearRect(0, 0, W, H);
+      ps.forEach(p => { p.vy += .35; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c; ctx.globalAlpha = Math.max(0, 1 - dt / 3800); ctx.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); ctx.restore(); });
+      if (dt < 3800) requestAnimationFrame(step); else cv.remove();
+    };
+    requestAnimationFrame(step);
+  }
   function renderCdiResult(main) {
     const t = cdiTests().find(x => x.id === sub.cdiResult.id);
-    const tries = (S.cdi || {})[t.id] || [], att = tries.find(a => a.at === sub.cdiResult.at) || tries[tries.length - 1];
+    const tries = t ? ((S.cdi || {})[t.id] || []) : [], att = tries.find(a => a.at === sub.cdiResult.at) || tries[tries.length - 1];
     if (!t || !att) { sub.cdiResult = null; return renderCdi(main); }
+    const fresh = sub.cdiResult.fresh; sub.cdiResult.fresh = false;
     const m = cdiMark(t, att.ans);
+    const hasScriptAll = t.script && Object.values(t.script).some(Boolean);
     const hasScript = q => { const p = t.parts.find(pp => q >= pp.range[0] && q <= pp.range[1]); return p && t.script && t.script[p.n] && t.script[p.n].includes('[[' + q + ':'); };
     const rows = p => { const out = []; for (let q = p.range[0]; q <= p.range[1]; q++) { const r = m.res[q]; out.push(`<tr class="${r.ok ? 'ok' : 'no'}"><td><b>${q}</b></td><td>${r.given ? esc(r.given) : '<span class="cx-empty">no answer</span>'}</td><td>${r.ok ? '<span class="cx-tick">✓ Correct</span>' : `<span class="cx-cross">✗</span> ${esc(r.correct)}`}</td><td>${hasScript(q) ? `<a href="#cxa${q}" class="cx-find" data-find="${q}">Show in audioscript</a>` : ''}</td></tr>`); } return out.join(''); };
     const partScore = p => { let n = 0; for (let q = p.range[0]; q <= p.range[1]; q++) if (m.res[q].ok) n++; return n; };
     main.innerHTML = `
       <div class="p-grid">
-        <div><a href="#s-cdi" class="p-link" id="cxBackList">← CDI Materials</a><h1 style="margin-top:8px">${esc(t.title)}: your results</h1><p class="p-sub">${esc(fmtDay(att.at))}</p></div>
-        <div class="cx-score">
-          <div><span class="note">Band score</span><b>${fmtBand(m.band)}</b></div>
-          <div><span class="note">Correct answers</span><b>${m.raw}<small>/40</small></b></div>
-          ${t.parts.map(p => `<div><span class="note">Part ${p.n}</span><b>${partScore(p)}<small>/10</small></b></div>`).join('')}
+        <div><a href="#s-cdi" class="p-link" id="cxBackList">← CDI Materials</a></div>
+        <div class="cx-hero ${fresh ? 'pop' : ''}">
+          <span class="note">${esc(t.title)} · ${esc(fmtDay(att.at))}</span>
+          <p class="cx-cheer">${cdiCheer(m.band)}</p>
+          <div class="cx-band"><small>Band score</small><b id="cxBandNum">${fmtBand(m.band)}</b></div>
+          <p class="cx-raw"><b>${m.raw}</b> of 40 correct answers</p>
+          <div class="cx-parts">${t.parts.map(p => { const s = partScore(p); return `<div><span>Part ${p.n}</span><b>${s}<small>/10</small></b><i style="--w:${s * 10}%"></i></div>`; }).join('')}</div>
         </div>
-        <div class="p-card"><h3>Answer analysis</h3><p class="p-sub" style="margin:4px 0 12px">Correct answers are ticked. For each wrong answer you can see the right one${t.script && Object.values(t.script).some(Boolean) ? ', and where the speaker gives it in the audioscript' : ''}.</p>
-          ${t.parts.map(p => `<h4 class="cx-ph">Part ${p.n}</h4><div class="cx-tablewrap"><table class="cx-res"><tr><th>Q</th><th>Your answer</th><th>Result</th><th></th></tr>${rows(p)}</table></div>`).join('')}
+        <div class="p-card"><h3>Answer analysis</h3><p class="p-sub" style="margin:4px 0 12px">Correct answers are ticked. For each wrong answer you can see the right one${hasScriptAll ? ', and where the speaker gives it in the audioscript' : ''}.</p>
+          ${t.parts.map(p => `<h4 class="cx-ph">Part ${p.n} · ${partScore(p)}/10</h4><div class="cx-tablewrap"><table class="cx-res"><tr><th>Q</th><th>Your answer</th><th>Result</th><th></th></tr>${rows(p)}</table></div>`).join('')}
         </div>
-        ${t.script && Object.values(t.script).some(Boolean) ? `<div class="p-card"><h3>Audioscript</h3><p class="p-sub" style="margin:4px 0 0">Numbered highlights show where each answer is spoken. Answers you missed are marked in red; key vocabulary is in bold.</p>
+        ${hasScriptAll ? `<div class="p-card"><h3>Audioscript</h3><p class="p-sub" style="margin:4px 0 0">Numbered highlights show where each answer is spoken. Answers you missed are marked in red; key vocabulary is highlighted.</p>
           ${t.parts.filter(p => t.script[p.n]).map(p => `<h4 class="cx-ph">Part ${p.n}</h4><div class="cx-script"><p>${cdiScript(t.script[p.n], m.res)}</p></div>`).join('')}</div>` : ''}
         <div class="p-btnrow"><button class="btn btn-deep btn-sm" type="button" id="cxAgain">Take the test again</button><a class="btn btn-outline btn-sm" href="#s-cdi" id="cxBackList2">Back to CDI Materials</a></div>
       </div>`;
@@ -2803,6 +3007,15 @@
     q$('cxBackList').addEventListener('click', back); q$('cxBackList2').addEventListener('click', back);
     q$('cxAgain').addEventListener('click', () => { sub.cdiResult = null; cdiIntro(t, main); });
     main.querySelectorAll('[data-find]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const mk = q$('cxa' + a.dataset.find); if (mk) { mk.scrollIntoView({ behavior: 'smooth', block: 'center' }); mk.classList.add('flash'); setTimeout(() => mk.classList.remove('flash'), 1600); } }));
+    if (fresh) {
+      // count the band up and celebrate
+      const el = q$('cxBandNum'), target = m.band, t0 = performance.now();
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const step = now => { const p = Math.min(1, (now - t0) / 1100); el.textContent = fmtBand(Math.round(target * (1 - Math.pow(1 - p, 3)) * 2) / 2); if (p < 1) requestAnimationFrame(step); };
+        requestAnimationFrame(step);
+      }
+      setTimeout(cdiConfetti, 350);
+    }
   }
 
   /* ===================== PROGRESS ===================== */

@@ -1,5 +1,4 @@
 /* Prep with Abduaziz · CDI Materials (computer-delivered IELTS practice)
-   Listening Test 1, compiled by Olimjon Shokirov (shared as a free resource).
 
    Question text uses [[n]] for a gap answered by question n.
    Group types: table, notes, mcq (one answer), multi (choose several letters), match (drop-down letters).
@@ -12,7 +11,6 @@ window.CDI_TESTS = [
     id: 'listening-1',
     skill: 'listening',
     title: 'Listening Test 1',
-    credit: 'Compiled by Olimjon Shokirov',
     finalCheck: 120,          // seconds for the overall check after Part 4
     parts: [
       {
@@ -167,5 +165,112 @@ window.CDI_TESTS = [
       3: "Now turn to section three on page five.\n\nSection 3. You will hear two students called Sally and Steve discussing Sally's project on peer assessment, a system where students mark each other's work.\n\nFirst you have some time to look at questions 21-24 on page 5.\n\nNow listen carefully and answer questions 21-24.\n\nI can't believe you're still in the library Sally. You've been here all day.\n\nAre you still working on your peer assessment project?\n\nHi Steve. Yes, I'm still here and I'm nowhere near finished.\n\nI'm still processing the reading I've done on peer assessment. I'm interested to see if students marking each other's work is beneficial.\n\nI know a lot of the other students are pretty {{skeptical}} about its value as a way of assessing their performance.\n\nThey think the [[21:tutors are in favour of it because they don't have to spend so long marking]].\n\nBut I disagree. I think we can learn a great deal from it.\n\nYes, I can see one advantage being that it saves time spent going over things in class.\n\nWell, initially it doesn't seem to work that way and it can be quite a time consuming business because sometimes things have to be marked again if the tutor thinks the students' assessments aren't reliable.\n\nThe real gain is the fact that the students learn to stand back and [[22:assess their own assignments objectively]] because they're much more familiar with the marking system.\n\nYes, I can see that. It gives them an opportunity to {{reflect on their own performance}}.\n\nAnd how do they feel about having another student mark their work? Is that good for {{rapport}}?\n\nIn some cases, yes. In some cases, no. I think more research is needed to answer that question.\n\nWhat happens if a tutor notices that the marks for a particular assignment seem wrong?\n\n{{Should the students mark them again?}}\n\nThat might not make any difference. So in that case, the [[23:tutor would have to remark all those assignments]] and then go through the marking criteria really carefully with the students on the next assignment with some sample answers.\n\nRight.\n\nI've been reading about a research project on peer assessment. The researchers invited a group of students from two different universities to attend a one-day conference.\n\nThey also invited some university lecturers to attend. Each student gave a short presentation on a project of their choice.\n\nEach of these presentations was assessed individually by [[24:all the participants, both students and lecturers]].\n\nTo support their marking, they used a set of assessment guidelines that had been prepared the day before by a random selection of students.\n\nBefore you hear the rest of the discussion, you have some time to look at questions 25 to 30 on page 6.\n\nNow listen and answer questions 25 to 30.\n\nSo were the student markers reliable?\n\nWell, comparisons were made between certain categories of student markers and the group as a whole, including the lecturers.\n\nThe findings showed that there were some variations in the way different groups marked. Gender did come into play, for example.\n\nI expect the male students were more generous when marking female presenters were they?\n\n{{Quite the reverse}}, actually. They were [[25:harder on the female presenters]] than on the males. Which wasn't what I'd expected either.\n\nDid female students show any bias towards male presenters?\n\n[[26:Interestingly not.]] So does that suggest women are fairer and more reliable markers than men?\n\nWell, I wouldn't go that far. It's only a small sample. But significantly, the results showed that [[27:when women marked other women, this didn't affect the grades they gave]].\n\nHmm. What about age? Were you able to come to any conclusions about that?\n\nYes, because we had some {{mature students}} presenting and we found the marks awarded to them by their younger peers were [[28:rather more generous]].\n\nI wonder why that is. Now, you said there were groups of students from two universities. Did they tend to favour students making presentations from their own universities?\n\n[[29:It didn't seem to influence marking one way or the other]], which is quite encouraging. We've been interested to see if students' personal relationships affected their objectivity.\n\nOne striking variation though was in the students who'd been asked to help {{devise the criteria}} for the marking scheme.\n\nThey were actually the [[30:toughest markers of all]], {{marking consistently below the tutors}}.\n\nReally? Well, it sounds as if it's generated lots of useful data. I expect you'll be here for a day.\n\nThat is the end of section 3. You now have half a minute to check your answers.",
       4: "Now turn to section 4 on page 7.\n\nSection 4 You will hear part of a linguistics lecture about a language called Bislama that is spoken in the Pacific Islands.\n\nFirst, you have some time to look at questions 31-40 on page 7.\n\nNow, listen carefully and answer questions 31 to 40.\n\nGood morning and welcome back to the series of linguistics lectures.\n\nToday I will be talking about the language Bislama, which is a form of Pidgin English.\n\nLinguists use the term Pidgin to describe new languages that are created by combining two or more existing languages, often in a simplified form.\n\nThe study of Pidgin languages is important because it provides us with information about language change and modification.\n\nThe Pidgin English known as Bislama is used in the South Pacific Nation of Vanuatu, a group of islands where 81 first languages are still regularly used by the local people.\n\nThere are a further 17 local languages that are {{in danger of dying out}} and 8 that are being identified as [[31:extinct]].\n\nThis gives a total of 106 first languages in all, a very high number for a small country with a population of just 200,000 people.\n\nThen thinking about foreign languages, English is the most important and has {{official status}}, largely because it is the medium for all [[32:education]] purposes.\n\nHowever, it is Bislama that is the most widely spoken language in the country, used regularly by more than 90% of the population.\n\nWe should note here that in earlier times some people had negative feelings towards the language.\n\nIn fact, for many years it was {{commonly referred to as}} a [[33:broken]] language and its use was discouraged.\n\nBut attitudes have changed dramatically and today the people of Vanuatu are very proud of this unique language.\n\nIt is only when we understand the historical context that we can comprehend just why Bislama developed in Vanuatu.\n\nThe first form of pidgin English in this region can be traced to around 1800 when foreign traders arrived and local people were recruited to work as sailors.\n\nOn board multilingual ships, there was an obvious need for a common tongue and pidgin English was born.\n\nThis early form of Bislama continued to spread as trade in the Pacific developed in Sandalwood and other local commodities.\n\nThen from about 1860 a lot of people from Vanuatu traveled to Australia to work on the new [[34:plantations]] as {{labourers}}.\n\nAgain, because of the multilingual nature of these workplaces, it was very important to have a common language.\n\nFinally, in modern times, there have been other pressures that have maintained the need for a common language.\n\nLike many other parts of the world from about the 1950s, Vanuatu experienced a significant {{migration}} of its people from small villages, into the [[35:city]], and it has been here that Bislama has really established itself as the country's first language.\n\nSo then, how can we describe the language itself?\n\nIn general terms, pidgin languages can be defined as extremely simple versions of the original language.\n\nHowever, this is not a {{satisfactory definition}} in this case, and linguists prefer to describe Bislama as a [[36:developed]] pidgin, because it has more rules and ideas than most simple pidgin languages found in other parts of the world.\n\nLet's think first about the vocabulary.\n\nBecause Britain was the colonial power, the majority of Bislama's vocabulary is derived from English.\n\nHowever, some care needs to be taken here.\n\nFor example, the word from in Bislama can also mean because of, so we need to be aware that words can have a {{wider range}} of [[37:meanings]] in Bislama.\n\nIndeed, there are numerous other potentially misleading terms, and English is not the only contributor to the vocabulary.\n\nAgain, because of the region's history, there are some words, {{around 5 to 10%}}, that are derived from [[38:French]].\n\nThen, a relatively small number of words have been taken from local, Pacific languages.\n\nUsually this is the case where there is no English equivalent for naturally occurring phenomena, or to describe some aspect of the [[39:culture]] that is {{unique to the country}}.\n\nFinally, a word about grammar. Although the vocabulary is based largely on English, it's important to note that the grammatical structure of Bislama is derived from patterns common in the local languages of Vanuatu.\n\nSo, for example, there are two distinct pronouns meaning, we.\n\nOne means, I and you, and another means, I and some others, but not you.\n\nSounds confusing in English, but in the local languages, such distinctions are common.\n\nA different example concerns the word, long. It is almost the only [[40:preposition]] in Bislama, and may be used in place of a whole range of English words such as, at, to, with, on, in, and so on.\n\nWell, that is the end of the formal part of the lecture. If you have any questions now, I'll be most happy to answer.\n\nThat is the end of section 4. You now have half a minute to check your answers."
     }
+  },
+  {
+    id: 'listening-2',
+    skill: 'listening',
+    title: 'Listening Test 2',
+    finalCheck: 120,
+    parts: [
+      {
+        n: 1, audio: 'cdi/listening-2/part1.mp3', dur: 450, range: [1, 10],
+        groups: [
+          { type: 'form', from: 1, to: 10,
+            lead: 'Complete the form below.', rule: 'Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.',
+            title: 'Rental Property Application Form',
+            rows: [
+              ['<i>Example</i><br><b>Name:</b>', 'Susan <u>Smith</u>'],
+              ['<b>Phone number:</b>', '[[1]] (mobile)'],
+              ['<b>Email address:</b>', 'Susansmith@[[2]]'],
+              ['<b>Current address:</b>', '234 Becketts Road<br>Brisbane. 4054'],
+              ['<b>New Zealand Employer:</b>', 'Auckland Hospital'],
+              ['<b>Occupation:</b>', 'a [[3]]'],
+              ['<b>Rental start date:</b>', '8th February'],
+              ['<b>Preferred property type:</b>', '• first preference: a house with a [[4]]<br>• second preference: an apartment with a big [[5]]'],
+              ['<b>Bedrooms:</b>', 'two'],
+              ['<b>Furnishings:</b>', 'a [[6]] is required'],
+              ['<b>Maximum rent:</b>', '$ [[7]] per week'],
+              ['<b>Preferred location:</b>', 'near the [[8]]'],
+              ['<b>Other requirements:</b>', 'must have [[9]] nearby<br>would like [[10]] included in the rent']
+            ] }
+        ]
+      },
+      {
+        n: 2, audio: 'cdi/listening-2/part2.mp3', dur: 369, range: [11, 20],
+        groups: [
+          { type: 'notes', from: 11, to: 20,
+            lead: 'Complete the notes below.', rule: 'Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.',
+            title: 'The Pre-school Family Centre',
+            lines: [
+              { h: 'Features of the Pre-school Family Centre' },
+              { indent: 1, t: 'for children from [[11]] to 5 years old' },
+              { indent: 1, t: 'run as a [[12]] by parents, who attend with their children' },
+              { indent: 1, t: 'parents receive special [[13]] from the centre' },
+              { indent: 1, t: "children's activities organised in [[14]] age groups" },
+              { h: 'Facts about the Centre' },
+              { indent: 1, t: 'sessions from 9.30–12.30 each morning' },
+              { indent: 1, t: 'one afternoon session to help prepare older children for [[15]] at school' },
+              { indent: 1, t: 'parents must make several [[16]] before they enrol their child' },
+              { indent: 1, t: 'each centre is officially recognised and receives [[17]] funding' },
+              { h: "Parents' Commitments" },
+              { indent: 1, t: 'take on responsibility for a special [[18]]' },
+              { indent: 1, t: 'attend one [[19]]' },
+              { h: 'Practical Advice' },
+              { indent: 1, t: 'attend regularly to help your child gain [[20]]' },
+              { indent: 1, t: 'younger children may need to leave early' },
+              { indent: 1, t: 'provide a snack for your child' }
+            ] }
+        ]
+      },
+      {
+        n: 3, audio: 'cdi/listening-2/part3.mp3', dur: 414, range: [21, 30],
+        groups: [
+          { type: 'mcq', from: 21, to: 26, lead: 'Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.', title: 'Presentation on foot injuries among sports players',
+            qs: [
+              { q: 21, t: "John and Cath's presentation plans are different in", o: ['the examples used.', 'the order of information.', 'the main points made.'] },
+              { q: 22, t: 'What do the students agree about the anatomy section of their presentation?', o: ['It would be better if Cath spoke about it.', 'It should be kept quite short.', 'It should be based on information from the internet.'] },
+              { q: 23, t: 'What do the students agree to include in the last section?', o: ['visuals of injuries', 'demonstrations of treatment', 'interviews with patients'] },
+              { q: 24, t: 'What is said about the different types of heel injury?', o: ['Diagnosis is straightforward.', 'They are expensive to treat.', 'Some are more serious than others.'] },
+              { q: 25, t: 'On the subject of causes of heel injuries, the students agree to', o: ['focus on a single reason.', 'reject certain approaches.', 'use a source written by their professor.'] },
+              { q: 26, t: 'What does Cath say about stretching as a treatment?', o: ['It is potentially risky.', 'It is commonly confused with strengthening.', 'It is the least effective part of treatment.'] }
+            ] },
+          { type: 'multi', from: 27, to: 28, pick: 2,
+            lead: 'Choose <b>TWO</b> letters, <b>A–E</b>.',
+            t: 'Which <b>TWO</b> treatment techniques did the female runner find useful for her swollen heel?',
+            o: { A: 'massage', B: 'ultrasound', C: 'rest', D: 'balancing exercises', E: 'ice' } },
+          { type: 'multi', from: 29, to: 30, pick: 2,
+            lead: 'Choose <b>TWO</b> letters, <b>A–E</b>.',
+            t: 'Which <b>TWO</b> sports did the male sprinter find most effective during his rehabilitation programme?',
+            o: { A: 'swimming', B: 'weight-training', C: 'running on grass', D: 'cycling', E: 'jumping' } }
+        ]
+      },
+      {
+        n: 4, audio: 'cdi/listening-2/part4.mp3', dur: 376, range: [31, 40],
+        groups: [
+          { type: 'table', from: 31, to: 36,
+            lead: 'Complete the table below.', rule: 'Write <b>NO MORE THAN THREE WORDS</b> for each answer.',
+            title: 'Different Types of Supermarket Layout',
+            head: ['Layout', 'Description', 'Advantages', 'Disadvantages'],
+            rows: [
+              ['Grid', 'parallel aisles', '• efficient use of floor space<br>• controls [[31]]', '• uninteresting layout<br>• shoppers can [[32]] through their shopping'],
+              ['Free-form', '[[33]] organisation', '• customers need more [[34]] to find products', '• poor use of space, so less [[35]]'],
+              ['Boutique', 'displays arranged around a food speciality', '• separates space into [[36]]<br>• creates attractive image', '• poor use of space']
+            ] },
+          { type: 'match', from: 37, to: 40,
+            lead: 'Which types of products are placed in each location in supermarkets?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to questions 37–40.',
+            boxTitle: 'Types of Products',
+            o: { A: 'more expensive products', B: 'most profitable products', C: 'products reduced in price', D: 'products aimed at children', E: 'products requiring careful selection', F: 'slow-moving products' },
+            title: 'Locations',
+            items: [
+              { q: 37, t: 'quieter areas' },
+              { q: 38, t: 'end of aisles' },
+              { q: 39, t: 'middle shelves' },
+              { q: 40, t: 'near the entrance' }
+            ] }
+        ]
+      }
+    ],
+    key: {},        // answer key: coming from the instructor
+    script: {}
   }
 ];
